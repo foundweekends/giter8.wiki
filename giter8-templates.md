@@ -5,3 +5,4 @@
 * [softprops/chrome-plugin](https://github.com/softprops/chrome-plugin.g8) Google Chrome Plugin g8 template
 * [jrudolph/scalac-plugin](http://github.com/jrudolph/scalac-plugin.g8) sbt project for Scala Compiler Plugins
 * [chrislewis/unfiltered-gae](http://github.com/chrislewis/unfiltered-gae.g8) sbt project for Unfiltered on Google App Engine
+* [philcali/lwjgl-project](https://github.com/philcali/lwjgl.g8) sbt project with LWJGL integration
