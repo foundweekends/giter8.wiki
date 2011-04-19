@@ -6,3 +6,4 @@
 * [jrudolph/scalac-plugin](http://github.com/jrudolph/scalac-plugin.g8) sbt project for Scala Compiler Plugins
 * [chrislewis/unfiltered-gae](http://github.com/chrislewis/unfiltered-gae.g8) sbt project for Unfiltered on Google App Engine
 * [philcali/lwjgl-project](https://github.com/philcali/lwjgl.g8) sbt project with LWJGL integration
+* [pk11/pinky] (https://github.com/pk11/pinky.g8) sbt project template for pinky projects 
