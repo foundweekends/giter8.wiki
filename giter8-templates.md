@@ -7,3 +7,4 @@
 * [chrislewis/unfiltered-gae](http://github.com/chrislewis/unfiltered-gae.g8) sbt project for Unfiltered on Google App Engine
 * [philcali/lwjgl-project](https://github.com/philcali/lwjgl.g8) sbt project with LWJGL integration
 * [pk11/pinky] (https://github.com/pk11/pinky.g8) sbt project template for pinky projects 
+* [ajhager/libgdx-sbt-project](https://github.com/ajhager/libgdx-sbt-project.g8) sbt project for libgdx
