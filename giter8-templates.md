@@ -10,4 +10,4 @@
 * [pk11/pinky] (https://github.com/pk11/pinky.g8) sbt project template for pinky projects 
 * [ajhager/libgdx-sbt-project](https://github.com/ajhager/libgdx-sbt-project.g8) sbt project for libgdx
 * [scalatra/scalatra-sbt](https://github.com/scalatra/scalatra-sbt.g8) Basic Scalatra template using SBT 0.10.x.
-* [JanxSpirit/scalatra-mongodb](https://github.com/JanxSpirit/scalatra-mongodb.g8) template for a web application using Scalatra, Casbah and MongoDB - builds with SBT 0.10.x
+* [JanxSpirit/scalatra-mongodb](https://github.com/JanxSpirit/scalatra-mongodb.g8) template for a web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x
