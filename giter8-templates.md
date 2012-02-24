@@ -13,3 +13,4 @@
 * [JanxSpirit/scalatra-mongodb](https://github.com/JanxSpirit/scalatra-mongodb.g8) template for a web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x
 * [tabbykitten/android-scala-app](https://github.com/tabbykitten/android-scala-app.g8) SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer
 * [anvie/spray-rest-sbt-0.11.2](https://github.com/anvie/spray-rest-sbt-0.11.2.g8) SBT template for Spray Rest Sbt 0.11.2 included eclipse and idea plugins.
+* [eltimn/lift-mongo](https://github.com/eltimn/lift-mongo.g8) Template to get a Lift-MongoDB webapp up and running quickly
