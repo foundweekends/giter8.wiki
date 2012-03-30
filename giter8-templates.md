@@ -15,4 +15,4 @@
 * [anvie/spray-rest-sbt-0.11.2](https://github.com/anvie/spray-rest-sbt-0.11.2.g8) SBT template for Spray Rest Sbt 0.11.2 included eclipse and idea plugins.
 * [eltimn/lift-mongo](https://github.com/eltimn/lift-mongo.g8) Template to get a Lift-MongoDB webapp up and running quickly.
 * [ripla/vaadin-scala](https://github.com/ripla/vaadin-scala.g8) Template to easily get started with a Scala Vaadin project using the Scaladin add-on.
-* [snowdale/finagle-thrift](https://github.com/snowdale/finagle-thrift.g8) Template to get started with a Finagle Thrift sample project using XSBT with Twitter Scrooge plugin.
+* [snowdale/finagle-thrift](https://github.com/snowdale/finagle-thrift.g8) xsbt template for Finagle Thrift app using Scrooge.
