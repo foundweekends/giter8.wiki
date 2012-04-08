@@ -16,3 +16,4 @@
 * [eltimn/lift-mongo](https://github.com/eltimn/lift-mongo.g8) Template to get a Lift-MongoDB webapp up and running quickly.
 * [ripla/vaadin-scala](https://github.com/ripla/vaadin-scala.g8) Template to easily get started with a Scala Vaadin project using the Scaladin add-on.
 * [snowdale/finagle-thrift](https://github.com/snowdale/finagle-thrift.g8) xsbt template for Finagle Thrift app using Scrooge.
+* [akollegger/unfiltered-neo4j-on-heroku](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) Unfiltered, dispatch to Neo4j, host on Heroku
