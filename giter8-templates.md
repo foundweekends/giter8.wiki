@@ -17,3 +17,4 @@
 * [ripla/vaadin-scala](https://github.com/ripla/vaadin-scala.g8) Template to easily get started with a Scala Vaadin project using the Scaladin add-on.
 * [snowdale/finagle-thrift](https://github.com/snowdale/finagle-thrift.g8) xsbt template for Finagle Thrift app using Scrooge.
 * [akollegger/unfiltered-neo4j-on-heroku](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) Unfiltered, dispatch to Neo4j, host on Heroku
+* [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8) SBT, Scalatra, Squeryl with usage samples, includes several plugins 
