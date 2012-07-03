@@ -19,3 +19,4 @@
 * [akollegger/unfiltered-neo4j-on-heroku](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) Unfiltered, dispatch to Neo4j, host on Heroku
 * [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8) SBT, Scalatra, Squeryl with usage samples, includes several plugins 
 * [exu/phalcon.g8.git](https://exu@github.com/exu/phalcon.g8.git) CPhalcon basic template
+* [jackywyz/sbtweb-app.g8.git](https://jackywyz@github.com/jackywyz/sbtweb-app.g8.git) sbt web project basic template
