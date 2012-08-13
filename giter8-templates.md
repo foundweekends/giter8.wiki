@@ -20,4 +20,4 @@
 * [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8) SBT, Scalatra, Squeryl with usage samples, includes several plugins 
 * [exu/phalcon.g8.git](https://exu@github.com/exu/phalcon.g8.git) CPhalcon basic template
 * [jackywyz/sbtweb-app.g8.git](https://jackywyz@github.com/jackywyz/sbtweb-app.g8.git) sbt web project basic template
-* [https://github.com/mads379/lift-blank.g8](https://github.com/mads379/lift-blank.g8) Liftweb minimalistic project
+* [mads379/lift-blank.g8](https://github.com/mads379/lift-blank.g8) Liftweb minimalistic project
