@@ -21,3 +21,6 @@
 * [exu/phalcon.g8.git](https://exu@github.com/exu/phalcon.g8.git) CPhalcon basic template
 * [jackywyz/sbtweb-app.g8.git](https://jackywyz@github.com/jackywyz/sbtweb-app.g8.git) sbt web project basic template
 * [mads379/lift-blank.g8](https://github.com/mads379/lift-blank.g8) Liftweb minimalistic project
+* [typesafehub/scala-sbt](https://github.com/typesafehub/scala-sbt.g8) Plain scala project template
+* [typesafehub/akka-scala-sbt](https://github.com/typesafehub/akka-scala-sbt.g8) Akka project template for Scala (and sbt) users
+* [typesafehub/play-scala](https://github.com/typesafehub/play-scala.g8) Play project template for Scala users
