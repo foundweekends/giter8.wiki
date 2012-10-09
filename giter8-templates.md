@@ -24,3 +24,4 @@
 * [typesafehub/scala-sbt](https://github.com/typesafehub/scala-sbt.g8) Plain scala project template
 * [typesafehub/akka-scala-sbt](https://github.com/typesafehub/akka-scala-sbt.g8) Akka project template for Scala (and sbt) users
 * [typesafehub/play-scala](https://github.com/typesafehub/play-scala.g8) Play project template for Scala users
+* [ymasory/sbt-code-quality](https://github.com/ymasory/sbt-code-quality.g8) CheckStyle and PMD for Java projects
