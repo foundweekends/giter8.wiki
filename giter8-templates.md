@@ -27,3 +27,4 @@
 * [typesafehub/play-scala](https://github.com/typesafehub/play-scala.g8) Play project template for Scala users
 * [ymasory/sbt-code-quality](https://github.com/ymasory/sbt-code-quality.g8) CheckStyle and PMD for Java projects
 * [ymasory/sbt](https://github.com/ymasory/sbt.g8) Generic sbt project for projects using GitHub
+* [adinapoli/sbt-revolver](https://github.com/adinapoli/scala-sbt-revolver.g8) Generic sbt project with sbt-revolver
