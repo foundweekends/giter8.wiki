@@ -30,3 +30,4 @@
 * [adinapoli/sbt-revolver](https://github.com/adinapoli/scala-sbt-revolver.g8) Generic sbt project with sbt-revolver
 * [adinapoli/scalaz-revolver](https://github.com/adinapoli/scalaz-revolver.g8.git) Generic sbt project with scalaz 7 and sbt-revolver
 * [vdemeester/java-mvn-vaadin](https://github.com/vdemeester/java-mvn-vaadin.g8.git) Maven Java project with vaadin dependencies
+* [gfrison/proto-app] archetype of any Java or Groovy standalone application based on Springframework and Gradle
