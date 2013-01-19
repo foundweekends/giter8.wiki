@@ -31,3 +31,4 @@
 * [adinapoli/scalaz-revolver](https://github.com/adinapoli/scalaz-revolver.g8.git) Generic sbt project with scalaz 7 and sbt-revolver
 * [vdemeester/java-mvn-vaadin](https://github.com/vdemeester/java-mvn-vaadin.g8.git) Maven Java project with vaadin dependencies
 * [gfrison/proto-app](https://github.com/gfrison/proto-app.g8) archetype of any Java or Groovy standalone application based on Spring (Grails DSL) and Gradle
+* [davececere/unfiltered-squeryl-war.g8](https://https://github.com/davececere/unfiltered-squeryl-war.g8) Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact
