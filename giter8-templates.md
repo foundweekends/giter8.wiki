@@ -32,3 +32,4 @@
 * [vdemeester/java-mvn-vaadin](https://github.com/vdemeester/java-mvn-vaadin.g8.git) Maven Java project with vaadin dependencies
 * [gfrison/proto-app](https://github.com/gfrison/proto-app.g8) archetype of any Java or Groovy standalone application based on Spring (Grails DSL) and Gradle
 * [davececere/unfiltered-squeryl-war.g8](https://https://github.com/davececere/unfiltered-squeryl-war.g8) Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact
+* [marceloemanoel/gradle-plugin-template.g8](https://github.com/marceloemanoel/gradle-plugin-template.g8) Gradle plugin  template with info for deploy at maven central.
