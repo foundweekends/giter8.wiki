@@ -34,3 +34,4 @@
 * [davececere/unfiltered-squeryl-war.g8](https://github.com/davececere/unfiltered-squeryl-war.g8) Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact
 * [marceloemanoel/gradle-plugin-template.g8](https://github.com/marceloemanoel/gradle-plugin-template.g8) Gradle plugin  template with info for deploy at maven central.
 * [dkrieg/scalatra-angularjs-seed.g8](https://github.com/dkrieg/scalatra-angularjs-seed.g8.git) Template for web app with Scalatra, AngularJS, AngularUI-Boostrap, CoffeeScript, Less, Jasmine, Scala 2.10.0, sbt 0.12.2.
+* [jugchennai/scalafx.g8](https://github.com/jugchennai/scalafx.g8) Creates a scalaFX project with build support of sbt and dependencies.
