@@ -36,3 +36,4 @@
 * [dkrieg/scalatra-angularjs-seed.g8](https://github.com/dkrieg/scalatra-angularjs-seed.g8.git) Template for web app with Scalatra, AngularJS, AngularUI-Boostrap, CoffeeScript, Less, Jasmine, Scala 2.10.0, sbt 0.12.2.
 * [jugchennai/scalafx.g8](https://github.com/jugchennai/scalafx.g8) Creates a scalaFX project with build support of sbt and dependencies.
 * [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) Template for a ready to go Play Framework 2.1 application.  Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.
+* [matlockx / simple-gradle-scala.g8](https://github.com/matlockx/simple-gradle-scala.g8) Template for a scala project with gradle and heroku support.
