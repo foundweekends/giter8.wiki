@@ -38,3 +38,4 @@
 * [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) Template for a ready to go Play Framework 2.1 application.  Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.
 * [matlockx / simple-gradle-scala.g8](https://github.com/matlockx/simple-gradle-scala.g8) Template for a scala project with gradle and heroku support.
 * [mhamrah / sbt](https://github.com/mhamrah/sbt.g8) A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka.
+* [non / caliper.g8](https://github.com/non/caliper.g8) Template for writing micro-benchmarks using Caliper.
