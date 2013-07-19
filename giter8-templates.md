@@ -40,4 +40,4 @@
 * [matlockx / simple-gradle-scala.g8](https://github.com/matlockx/simple-gradle-scala.g8) Template for a scala project with gradle and heroku support.
 * [mhamrah / sbt](https://github.com/mhamrah/sbt.g8) A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka.
 * [non / caliper.g8](https://github.com/non/caliper.g8) Template for writing micro-benchmarks using Caliper.
-* [rlazoti/scala-sbt.g8](https://github.com/rlazoti/scala-sbt.g8) Template for app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.
+* [rlazoti/scala-sbt](https://github.com/rlazoti/scala-sbt.g8) Template for app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.
