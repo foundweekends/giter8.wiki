@@ -41,3 +41,4 @@
 * [mhamrah / sbt](https://github.com/mhamrah/sbt.g8) A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka.
 * [non / caliper.g8](https://github.com/non/caliper.g8) Template for writing micro-benchmarks using Caliper.
 * [rlazoti/scala-sbt](https://github.com/rlazoti/scala-sbt.g8) Template for app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.
+* [anvie/sbt-simple-project](https://github.com/anvie/sbt-simple-project.g8) Template for creating simple sbt project (single project).
