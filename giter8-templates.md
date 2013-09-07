@@ -18,7 +18,8 @@
 * [eltimn/lift-mongo](https://github.com/eltimn/lift-mongo.g8) Template to get a Lift-MongoDB webapp up and running quickly.
 * [ripla/vaadin-scala](https://github.com/ripla/vaadin-scala.g8) Template to easily get started with a Scala Vaadin project using the Scaladin add-on.
 * [snowdale/finagle-thrift](https://github.com/snowdale/finagle-thrift.g8) xsbt template for Finagle Thrift app using Scrooge.
-* [MasseGuillaume/scrooge](https://github.com/MasseGuillaume/scrooge.g8) annother template for Finagle Thrift using Scrooge
+* [MasseGuillaume/scrooge](https://github.com/MasseGuillaume/scrooge.g8) another template for Finagle Thrift using Scrooge
+* [jeffling/sbt-finagle](https://github.com/jeffling/sbt-finagle.g8) Finagle Thrift template (with scrooge) with subprojects for the interface and server for easy deploying and publishing.
 * [akollegger/unfiltered-neo4j-on-heroku](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) Unfiltered, dispatch to Neo4j, host on Heroku
 * [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8) SBT, Scalatra, Squeryl with usage samples, includes several plugins 
 * [exu/phalcon.g8.git](https://exu@github.com/exu/phalcon.g8.git) CPhalcon basic template
