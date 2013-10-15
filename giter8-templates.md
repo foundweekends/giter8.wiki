@@ -46,3 +46,4 @@
 * [anvie/sbt-simple-project](https://github.com/anvie/sbt-simple-project.g8) Template for creating simple sbt project (single project).
 * [chototsu/mmstempl.g8](https://github.com/chototsu/mmstempl.g8) Template for MikMikuStudio.
 * [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8) Template for MikMikuStudio(Android version).
+* [akiomik/scala-migrations.g8](https://github.com/akiomik/scala-migrations.g8) A template for sbt projects using [scala-migrations](https://code.google.com/p/scala-migrations/).
