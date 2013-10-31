@@ -27,7 +27,7 @@
 * [mads379/lift-blank.g8](https://github.com/mads379/lift-blank.g8) Liftweb minimalistic project
 * [typesafehub/scala-sbt](https://github.com/typesafehub/scala-sbt.g8) Plain scala project template
 * [typesafehub/akka-scala-sbt](https://github.com/typesafehub/akka-scala-sbt.g8) Akka project template for Scala (and sbt) users
-* [typesafehub/play-scala](https://github.com/typesafehub/play-scala.g8) Play project template for Scala users
+* [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8) Play project template for Scala users
 * [ymasory/sbt-code-quality](https://github.com/ymasory/sbt-code-quality.g8) CheckStyle and PMD for Java projects
 * [ymasory/sbt](https://github.com/ymasory/sbt.g8) Generic sbt project for projects using GitHub
 * [adinapoli/sbt-revolver](https://github.com/adinapoli/scala-sbt-revolver.g8) Generic sbt project with sbt-revolver
