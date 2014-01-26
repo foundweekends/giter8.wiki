@@ -51,3 +51,4 @@
 * [akiomik/scala-migrations.g8](https://github.com/akiomik/scala-migrations.g8) A template for sbt projects using [scala-migrations](https://code.google.com/p/scala-migrations/).
 * [ctranxuan/sbt-multi-modules.g8](https://github.com/ctranxuan/sbt-multi-modules.g8) A template for sbt multi-modules project
 * [akiomik/sbt-plugin.g8](https://github.com/akiomik/sbt-plugin.g8) A template for sbt plugins
+* [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8) A template for Play Framework with Twitter Bootstrap (Java)
