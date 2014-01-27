@@ -52,3 +52,4 @@
 * [ctranxuan/sbt-multi-modules.g8](https://github.com/ctranxuan/sbt-multi-modules.g8) A template for sbt multi-modules project
 * [akiomik/sbt-plugin.g8](https://github.com/akiomik/sbt-plugin.g8) A template for sbt plugins
 * [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8) A template for Play Framework with Twitter Bootstrap (Java)
+* [tysonjh/sprayTwirlTemplate.g8](https://github.com/tysonjh/sprayTwirlTemplate.g8) A template for spray-can with twirl, templating, assembly, revolver (Scala)
