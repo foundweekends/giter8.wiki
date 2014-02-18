@@ -54,3 +54,4 @@
 * [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8) A template for Play Framework with Twitter Bootstrap (Java)
 * [tysonjh/sprayTwirlTemplate.g8](https://github.com/tysonjh/sprayTwirlTemplate.g8) A template for spray-can with twirl, templating, assembly, revolver (Scala)
 * [tysonjh/scalaMacro.g8](https://github.com/tysonjh/scalaMacro.g8) A template for Scala Macros using the Macro Paradise plugin.
+* [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8) A modern (2014) template for Scala Akka projects with sbt
