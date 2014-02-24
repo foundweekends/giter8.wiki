@@ -55,3 +55,4 @@
 * [tysonjh/sprayTwirlTemplate.g8](https://github.com/tysonjh/sprayTwirlTemplate.g8) A template for spray-can with twirl, templating, assembly, revolver (Scala)
 * [tysonjh/scalaMacro.g8](https://github.com/tysonjh/scalaMacro.g8) A template for Scala Macros using the Macro Paradise plugin.
 * [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8) A modern (2014) template for Scala Akka projects with sbt
+* [barnesjd/scala-oss.g8](https://github.com/barnesjd/scala-oss.g8) A template for creating an open-source Scala project.
