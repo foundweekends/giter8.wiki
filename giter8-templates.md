@@ -2,7 +2,7 @@
 * [pmandera/basic-scala-project](https://github.com/pmandera/basic-scala-project.g8) Simple scala project. Fork of [fayimora/basic-scala-project](https://github.com/fayimora/basic-scala-project.g8) using specs2 instead of ScalaTest.
 * [gseitz/android-sbt-project](http://github.com/gseitz/android-sbt-project.g8) sbt project for Android
 * [n8han/giter8](http://github.com/n8han/giter8.g8) sbt project for new giter8 templates
-* [n8han/unfiltered-netty](http://github.com/n8han/unfiltered-netty.g8) sbt project for Unfiltered with Netty
+* [unfiltered/unfiltered-netty](http://github.com/unfiltered/unfiltered-netty.g8) sbt project for Unfiltered with Netty
 * [softprops/unfiltered](http://github.com/softprops/unfiltered.g8) sbt project for Unfiltered with Jetty
 * [mindcandy/unfiltered-rest-gatling](https://github.com/mindcandy/unfiltered-rest-gatling.g8) sbt project for Unfiltered with Netty, Gatling load testing, and Specs2
 * [softprops/chrome-plugin](https://github.com/softprops/chrome-plugin.g8) Google Chrome Plugin g8 template
