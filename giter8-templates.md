@@ -8,6 +8,7 @@
 * [softprops/chrome-plugin](https://github.com/softprops/chrome-plugin.g8) Google Chrome Plugin g8 template
 * [jrudolph/scalac-plugin](http://github.com/jrudolph/scalac-plugin.g8) sbt project for Scala Compiler Plugins
 * [chrislewis/unfiltered-gae](http://github.com/chrislewis/unfiltered-gae.g8) sbt project for Unfiltered on Google App Engine
+* [giTorto/template-openRefine-extension.g8](https://github.com/giTorto/template-openRefine-extension.g8) Template to easily get started with an OpenRefine extension.
 * [chrislewis/basic-project](https://github.com/chrislewis/basic-project.g8) bootstrapped sbt project with simple configuration
 * [philcali/lwjgl-project](https://github.com/philcali/lwjgl.g8) sbt project with LWJGL integration
 * [pk11/pinky] (https://github.com/pk11/pinky.g8) sbt project template for pinky projects 
