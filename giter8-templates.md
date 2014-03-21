@@ -58,4 +58,4 @@
 * [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8) A modern (2014) template for Scala Akka projects with sbt
 * [barnesjd/scala-oss.g8](https://github.com/barnesjd/scala-oss.g8) A template for creating an open-source Scala project.
 * [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) A template for creating [Spark](https://spark.incubator.apache.org/) basic project.
-* [sebnozzi/scala-js](https://github.com/sebnozzi/scala-js.g8) A template for a basic [Scala.js](http://www.scala-js.org/) project.
+* [sebnozzi/scala-js](https://github.com/sebnozzi/scala-js.g8) A template for a basic [Scala.js](http://www.scala-js.org/) project, with deps for the DOM API and jQuery FFI stubs for static types.
