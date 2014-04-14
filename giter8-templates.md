@@ -60,3 +60,4 @@
 | [barnesjd/scala-oss.g8](https://github.com/barnesjd/scala-oss.g8) | A template for creating an open-source Scala project. |
 | [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) | A template for creating [Spark](https://spark.incubator.apache.org/) basic project. |
 | [sebnozzi/scala-js](https://github.com/sebnozzi/scala-js.g8) | A template for a basic [Scala.js](http://www.scala-js.org/) project, with deps for the DOM API and jQuery FFI stubs for static types. |
+| [jimschubert/finatra-app](https://github.com/jimschubert/finatra-app.g8) | A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra |
