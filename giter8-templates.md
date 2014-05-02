@@ -62,3 +62,5 @@
 | [sebnozzi/scala-js](https://github.com/sebnozzi/scala-js.g8) | A template for a basic [Scala.js](http://www.scala-js.org/) project, with deps for the DOM API and jQuery FFI stubs for static types. |
 | [jimschubert/finatra-app](https://github.com/jimschubert/finatra-app.g8) | A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra |
 | [semberal/slick-sbt-project](https://github.com/semberal/slick-sbt-project.g8) | A template for Slick database access library with BoneCP connection pool and Typesafe config |
+| [omphe/cr_scala_cli](https://github.com/omphe/cr_scala_cli.g8) | Simple Scala CLI app template with Scallop option handling |
+| [omphe/ansible_project](https://github.com/omphe/ansible_project.g8) | A template for [Ansible](http://www.ansible.com/home) projects according to [best-practice directory layouts](http://docs.ansible.com/playbooks_best_practices.html#directory-layout)|
