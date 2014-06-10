@@ -64,3 +64,4 @@
 | [semberal/slick-sbt-project](https://github.com/semberal/slick-sbt-project.g8) | A template for Slick database access library with BoneCP connection pool and Typesafe config |
 | [omphe/cr_scala_cli](https://github.com/omphe/cr_scala_cli.g8) | Simple Scala CLI app template with Scallop option handling |
 | [omphe/ansible_project](https://github.com/omphe/ansible_project.g8) | A template for [Ansible](http://www.ansible.com/home) projects according to [best-practice directory layouts](http://docs.ansible.com/playbooks_best_practices.html#directory-layout)|
+| [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8) | A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna)
