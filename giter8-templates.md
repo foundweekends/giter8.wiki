@@ -57,7 +57,8 @@
 | [tysonjh/sprayTwirlTemplate.g8](https://github.com/tysonjh/sprayTwirlTemplate.g8) | A template for spray-can with twirl, templating, assembly, revolver (Scala) |
 | [tysonjh/scalaMacro.g8](https://github.com/tysonjh/scalaMacro.g8) | A template for Scala Macros using the Macro Paradise plugin. |
 | [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8) | A modern (2014) template for Scala Akka projects with sbt |
-| [barnesjd/scala-oss.g8](https://github.com/barnesjd/scala-oss.g8) | A template for creating an open-source Scala project. |
+| [joescii/scala-oss.g8](https://github.com/joescii/scala-oss.g8) | A template for creating an open-source Scala project. |
+| [joescii/lift-ng.g8](https://github.com/joescii/lift-ng.g8) | A template for getting off the ground with Scala, Lift, and AngularJS |
 | [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) | A template for creating [Spark](https://spark.incubator.apache.org/) basic project. |
 | [sebnozzi/scala-js](https://github.com/sebnozzi/scala-js.g8) | A template for a basic [Scala.js](http://www.scala-js.org/) project, with deps for the DOM API and jQuery FFI stubs for static types. |
 | [jimschubert/finatra-app](https://github.com/jimschubert/finatra-app.g8) | A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra |
