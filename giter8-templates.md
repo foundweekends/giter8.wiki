@@ -68,4 +68,4 @@
 | [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8) | A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna)
 | [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) | giter8 template project for team who wants to use scala, play, macwire and reactive mongo |
 | [mefellows/respite-sbt](https://github.com/mefellows/respite-sbt.g8) | SBT project for the [Respite](https://github.com/mefellows/respite) REST micro-framework |
-| [codesolid/cassandra](https://github.com/codesolid/cassandra.g8) | giter8 project featuring Cassandra in a simple ScalaTest project, configured with TypeSafe configuration [Respite](https://github.com/mefellows/respite) REST micro-framework |
+| [codesolid/cassandra](https://github.com/codesolid/cassandra.g8) | giter8 project featuring Cassandra in a simple ScalaTest project, with TypeSafe configuration |
