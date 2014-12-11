@@ -70,3 +70,4 @@
 | [mefellows/respite-sbt](https://github.com/mefellows/respite-sbt.g8) | SBT project for the [Respite](https://github.com/mefellows/respite) REST micro-framework |
 | [codesolid/cassandra](https://github.com/codesolid/cassandra.g8) | giter8 project featuring Cassandra in a simple ScalaTest project, with TypeSafe configuration |
 | [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8) | unfiltered heroku giter8 template |
+| [anvie/multiproject](https://github.com/anvie/multiproject.g8) | Template for multi project sbt |
