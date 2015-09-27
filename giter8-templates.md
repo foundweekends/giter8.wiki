@@ -73,3 +73,4 @@
 | [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8) | unfiltered heroku giter8 template |
 | [anvie/multiproject](https://github.com/anvie/multiproject.g8) | Template for multi project sbt |
 | [chriscoffey/multi-project](https://github.com/chriscoffey/multi-project.g8) | A multi-project build with packaging and dependencies |
+| [bneil/finch-skeleton.g8](https://github.com/bneil/finch-skeleton.g8) | A project that centers on finagle/finch using circe, scalaz, scalacheck and shapeless |
