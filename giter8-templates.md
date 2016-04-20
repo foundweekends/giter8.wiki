@@ -1,5 +1,6 @@
 | Template | Description |
 | ---------|------------ |
+| [ferhtaydn/sbt-skeleton](https://github.com/ferhtaydn/sbt-skeleton.g8) | Simple Sbt & Scala project. |
 | [fayimora/basic-scala-project](https://github.com/fayimora/basic-scala-project.g8) | Simple scala project with ScalaTest. Very easily configurable! |
 | [pmandera/basic-scala-project](https://github.com/pmandera/basic-scala-project.g8) | Simple scala project. Fork of [fayimora/basic-scala-project](https://github.com/fayimora/basic-scala-project.g8) using specs2 instead of ScalaTest. |
 | [gseitz/android-sbt-project](http://github.com/gseitz/android-sbt-project.g8) | sbt project for Android | 
