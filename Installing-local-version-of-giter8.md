@@ -4,7 +4,7 @@ When you're working on giter8 locally you probably want to try out your changes 
 
 - Change `g8version` in `project/build.scala` by adding `"-SNAPSHOT"`. 
 - Run `publish-local` from sbt.
-- From a shell session run `cs --local n8han/giter8/0.5.0-SNAPSHOT`. Use the version number you just wrote in `build.scala`
+- From a shell session run `cs --local foundweekends/giter8/0.5.0-SNAPSHOT`. Use the version number you just wrote in `build.scala`
 
 ## To refresh:
 
@@ -13,4 +13,4 @@ When you're working on giter8 locally you probably want to try out your changes 
 
 ## To get back to normal version:
 
-- From a shell session run `cs n8han/g8`
+- From a shell session run `cs foundweekends/g8`
