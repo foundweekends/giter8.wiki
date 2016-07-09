@@ -79,3 +79,4 @@
 | [tillrohrmann/flink-project](https://github.com/tillrohrmann/flink-project.g8) | A template for creating a [Flink](http://flink.apache.org) project. |
 | [temon/griya-basic.g8](https://github.com/temon/griya-basic.g8) | A template for start your liftweb project with spec2 |
 | [harshad-deo/sbtbase.g8](https://github.com/harshad-deo/sbtbase.g8) | Sbt project with linting, code formatting and a few useful plugins|
+| [edinhodzic/kyriakos-rest-micro-service-spray.g8](https://github.com/edinhodzic/kyriakos-rest-micro-service-spray.g8) | REST CRUD microservice based on Sbt, Spray, MongoDb, Kamon metrics |
