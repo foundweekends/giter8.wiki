@@ -74,7 +74,7 @@
 | [codesolid/cassandra.g8](https://github.com/codesolid/cassandra.g8) | giter8 project featuring Cassandra in a simple ScalaTest project, with TypeSafe configuration |
 | [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8) | unfiltered heroku giter8 template |
 | [anvie/multiproject.g8](https://github.com/anvie/multiproject.g8) | Template for multi project sbt |
-| [chriscoffey/multi-project](https://github.com/chriscoffey/multi-project.g8) | A multi-project build with packaging and dependencies |
+| [chriscoffey/multi-project.g8](https://github.com/chriscoffey/multi-project.g8) | A multi-project build with packaging and dependencies |
 | [bneil/finch-skeleton.g8](https://github.com/bneil/finch-skeleton.g8) | A project that centers on finagle/finch using circe, scalaz, scalacheck and shapeless |
 | [tillrohrmann/flink-project.g8](https://github.com/tillrohrmann/flink-project.g8) | A template for creating a [Flink](http://flink.apache.org) project. |
 | [temon/griya-basic.g8](https://github.com/temon/griya-basic.g8) | A template for start your liftweb project with spec2 |
