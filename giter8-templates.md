@@ -67,7 +67,7 @@
 | [jimschubert/finatra-app.g8](https://github.com/jimschubert/finatra-app.g8) | A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra |
 | [semberal/slick-sbt-project.g8](https://github.com/semberal/slick-sbt-project.g8) | A template for Slick database access library with BoneCP connection pool and Typesafe config |
 | [omphe/cr_scala_cli.g8](https://github.com/omphe/cr_scala_cli.g8) | Simple Scala CLI app template with Scallop option handling |
-| [omphe/ansible_project](https://github.com/omphe/ansible_project.g8) | A template for [Ansible](http://www.ansible.com/home) projects according to [best-practice directory layouts](http://docs.ansible.com/playbooks_best_practices.html#directory-layout)|
+| [omphe/ansible_project.g8](https://github.com/omphe/ansible_project.g8) | A template for [Ansible](http://www.ansible.com/home) projects according to [best-practice directory layouts](http://docs.ansible.com/playbooks_best_practices.html#directory-layout)|
 | [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8) | A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna)
 | [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) | giter8 template project for team who wants to use scala, play, macwire and reactive mongo |
 | [mefellows/respite-sbt.g8](https://github.com/mefellows/respite-sbt.g8) | SBT project for the [Respite](https://github.com/mefellows/respite) REST micro-framework |
