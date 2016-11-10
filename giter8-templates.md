@@ -81,3 +81,4 @@
 | [harshad-deo/sbtbase.g8](https://github.com/harshad-deo/sbtbase.g8) | Sbt project with linting, code formatting and a few useful plugins|
 | [edinhodzic/kyriakos-rest-micro-service-spray.g8](https://github.com/edinhodzic/kyriakos-rest-micro-service-spray.g8) | REST CRUD microservice based on Sbt, Spray, MongoDb, Kamon metrics |
 | [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8) | very simple and minimal akka-scala template |
+| [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8) | A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager |
