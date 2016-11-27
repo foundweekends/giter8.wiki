@@ -82,4 +82,5 @@
 | [edinhodzic/kyriakos-rest-micro-service-spray.g8](https://github.com/edinhodzic/kyriakos-rest-micro-service-spray.g8) | REST CRUD microservice based on Sbt, Spray, MongoDb, Kamon metrics |
 | [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8) | very simple and minimal akka-scala template |
 | [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8) | A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager |
-| [lewismj/sbt-template.g8](https://github.com/lewismj/sbt-template.g8) | Multi-module project with application |
+| [lewismj/sbt-template.g8](https://github.com/lewismj/sbt-template.g8) | Multi-module project with application (Scala 2.12, no use of Build.scala) |
+| [lewismj/sbt-library-template.g8](https://github.com/lewismj/sbt-library-template.g8) | A simple library project with assembly (Scala 2.12, no use of Build.scala) |
