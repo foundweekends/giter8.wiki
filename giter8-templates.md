@@ -84,3 +84,4 @@
 | [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8) | A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager |
 | [lewismj/sbt-template.g8](https://github.com/lewismj/sbt-template.g8) | Multi-module project with application (Scala 2.12, no use of Build.scala) |
 | [lewismj/sbt-library-template.g8](https://github.com/lewismj/sbt-library-template.g8) | A simple library project with assembly (Scala 2.12, no use of Build.scala) |
+| [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8) | A template for a really slim Play app that is almost Sinatra-like. |
