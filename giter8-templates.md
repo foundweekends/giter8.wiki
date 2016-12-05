@@ -86,3 +86,4 @@
 | [lewismj/sbt-library-template.g8](https://github.com/lewismj/sbt-library-template.g8) | A simple library project with assembly (Scala 2.12, no use of Build.scala) |
 | [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8) | A template for a really slim Play app that is almost Sinatra-like. |
 | [lloydmeta/ctdi-play.g8](https://github.com/lloydmeta/ctdi-play.g8) | Compile-time DI Play template. Includes test harnesses. |
+| [bsamaripa/http4s.g8](https://github.com/bsamaripa/http4s.g8) | A simple [http4s](https://github.com/http4s/http4s) template |
