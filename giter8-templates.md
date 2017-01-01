@@ -63,7 +63,6 @@
 | [joescii/lift-ng.g8](https://github.com/joescii/lift-ng.g8) | A template for getting off the ground with Scala, Lift, and AngularJS |
 | [joescii/presentera.g8](https://github.com/joescii/presentera.g8) | A template for making awesome presentations with Presentera |
 | [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) | A template for creating [Spark](https://spark.incubator.apache.org/) basic project. |
-| [sebnozzi/scala-js.g8](https://github.com/sebnozzi/scala-js.g8) | A template for a basic [Scala.js](http://www.scala-js.org/) project, with deps for the DOM API and jQuery FFI stubs for static types. |
 | [jimschubert/finatra-app.g8](https://github.com/jimschubert/finatra-app.g8) | A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra |
 | [semberal/slick-sbt-project.g8](https://github.com/semberal/slick-sbt-project.g8) | A template for Slick database access library with BoneCP connection pool and Typesafe config |
 | [omphe/cr_scala_cli.g8](https://github.com/omphe/cr_scala_cli.g8) | Simple Scala CLI app template with Scallop option handling |
