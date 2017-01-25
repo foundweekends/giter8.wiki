@@ -88,3 +88,4 @@
 | [bsamaripa/http4s.g8](https://github.com/bsamaripa/http4s.g8) | A simple [http4s](https://github.com/http4s/http4s) template |
 | [ict-group/ict-play-template.g8](https://github.com/ict-group/ict-play-template.g8) | A Play, Scalikejdbc, Swagger REST CRUD template |
 | [imarios/frameless.g8](https://github.com/imarios/frameless.g8) | A simple [frameless](https://github.com/adelbertc/frameless) template to start with more expressive types for [Spark](https://github.com/apache/spark) |
+| [orhanbalci/akka-http-microservice.g8](https://github.com/orhanbalci/akka-http-microservice.g8) | Akka Http Microservice template |
