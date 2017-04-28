@@ -61,7 +61,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [inkytonik/kiama.g8](https://github.com/inkytonik/kiama.g8)                           (Kiama-based Scala projects)
 
-## Other templates
+## Third-party templates
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated.
 
