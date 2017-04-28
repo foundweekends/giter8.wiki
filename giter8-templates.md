@@ -44,6 +44,10 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [scalatra/scalatra-sbt.g8](https://github.com/scalatra/scalatra-sbt.g8)               (Basic Scalatra template using SBT 0.13.x.)
 
+#### lift-ng
+
+- [joescii/lift-ng.g8](https://github.com/joescii/lift-ng.g8)                           (A template for getting off the ground with Scala, Lift, and AngularJS)
+
 #### Scala Native
 
 - [scala-native/scala-native.g8](https://github.com/scala-native/scala-native.g8)       (Scala Native)
@@ -61,7 +65,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [inkytonik/kiama.g8](https://github.com/inkytonik/kiama.g8)                           (Kiama-based Scala projects)
 
-## Third-party templates
+## Third-party and/or old templates
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated.
 
@@ -103,7 +107,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [jeffling/sbt-finagle.g8](https://github.com/jeffling/sbt-finagle.g8)                 (Finagle Thrift template (with scrooge) with subprojects for the interface and server for easy deploying and publishing.)
 - [jimschubert/finatra-app.g8](https://github.com/jimschubert/finatra-app.g8)           (A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra)
 - [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8)                   (A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager)
-- [joescii/lift-ng.g8](https://github.com/joescii/lift-ng.g8)                           (A template for getting off the ground with Scala, Lift, and AngularJS)
 - [joescii/presentera.g8](https://github.com/joescii/presentera.g8)                     (A template for making awesome presentations with Presentera)
 - [joescii/scala-oss.g8](https://github.com/joescii/scala-oss.g8)                       (A template for creating an open-source Scala project.)
 - [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8)       (SBT, Scalatra, Squeryl with usage samples, includes several plugins)
