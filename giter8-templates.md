@@ -30,6 +30,15 @@ Here are some templates maintained by the developers of the projects that are up
 - [lagom/lagom-scala.g8](https://github.com/lagom/lagom-scala.g8/)                      (A [Lagom](https://www.lagomframework.com/) Scala seed template for sbt)
 - [lagom/lagom-java.g8](https://github.com/lagom/lagom-java.g8/)                        (A [Lagom](https://www.lagomframework.com/) Java seed template for sbt)
 
+#### Scala Native
+
+- [scala-native/scala-native.g8](https://github.com/scala-native/scala-native.g8)       (Scala Native)
+- [scala-native/sbt-crossproject.g8](https://github.com/scala-native/sbt-crossproject.g8) (sbt-crosspoject)
+
+#### http4s
+
+- [http4s/http4s.g8](https://github.com/http4s/http4s.g8)                               (http4s services)
+
 #### Unfiltered
 
 - [unfiltered/unfiltered.g8](https://github.com/unfiltered/unfiltered.g8)               ([Unfiltered](http://unfiltered.ws/) application)
@@ -47,15 +56,6 @@ Here are some templates maintained by the developers of the projects that are up
 #### lift-ng
 
 - [joescii/lift-ng.g8](https://github.com/joescii/lift-ng.g8)                           (A template for getting off the ground with Scala, Lift, and AngularJS)
-
-#### Scala Native
-
-- [scala-native/scala-native.g8](https://github.com/scala-native/scala-native.g8)       (Scala Native)
-- [scala-native/sbt-crossproject.g8](https://github.com/scala-native/sbt-crossproject.g8) (sbt-crosspoject)
-
-#### http4s
-
-- [http4s/http4s.g8](https://github.com/http4s/http4s.g8)                               (http4s services)
 
 #### ScalaFX
 
