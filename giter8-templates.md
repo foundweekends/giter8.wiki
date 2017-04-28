@@ -1,3 +1,4 @@
+
 ### Templates from official sources
 
 Here are some templates maintained by the developers of the projects.
@@ -22,8 +23,15 @@ Here are some templates maintained by the developers of the projects.
 - [unfiltered/unfiltered-oauth-server.g8](https://github.com/unfiltered/unfiltered-oauth-server.g8) ([Unfiltered](http://unfiltered.ws/) OAuth server)
 - [unfiltered/unfiltered-oauth2-server.g8](https://github.com/unfiltered/unfiltered-oauth2-server.g8) ([Unfiltered](http://unfiltered.ws/) OAuth2 server)
 - [scalatra/scalatra-sbt.g8](https://github.com/scalatra/scalatra-sbt.g8)               (Basic Scalatra template using SBT 0.13.x.)
+- [scala-native/scala-native.g8](https://github.com/scala-native/scala-native.g8)       (Scala Native)
+- [scala-native/sbt-crossproject.g8](https://github.com/scala-native/sbt-crossproject.g8) (sbt-crosspoject)
+- [http4s/http4s.g8](https://github.com/http4s/http4s.g8)                               (http4s services)
+- [scalafx/scalafx.g8](https://github.com/scalafx/scalafx.g8)                           (Creates a ScalaFX project with build support of sbt and dependencies.)
+- [inkytonik/kiama.g8](https://github.com/inkytonik/kiama.g8)                           (Kiama-based Scala projects)
 
 ### Other templates
+
+Giter8 has been around since 2010, so some templates are fairly new while others are outdated.
 
 - [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
 - [ferhtaydn/sbt-skeleton.g8](https://github.com/ferhtaydn/sbt-skeleton.g8)             (Simple Sbt & Scala project.)
@@ -65,7 +73,6 @@ Here are some templates maintained by the developers of the projects.
 - [davececere/unfiltered-squeryl-war.g8](https://github.com/davececere/unfiltered-squeryl-war.g8)         (Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact)
 - [marceloemanoel/gradle-plugin-template.g8](https://github.com/marceloemanoel/gradle-plugin-template.g8) (Gradle plugin  template with info for deploy at maven central.)
 - [dkrieg/scalatra-angularjs-seed.g8](https://github.com/dkrieg/scalatra-angularjs-seed.g8.git)           (Template for web app with Scalatra, AngularJS, AngularUI-Boostrap, CoffeeScript, Less, Jasmine, Scala 2.10.0, sbt 0.12.2.)
-- [scalafx/scalafx.g8](https://github.com/scalafx/scalafx.g8)                           (Creates a ScalaFX project with build support of sbt and dependencies.)
 - [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) (Template for a ready to go Play Framework 2.1 application.  Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
 - [matlockx/simple-gradle-scala.g8](https://github.com/matlockx/simple-gradle-scala.g8) (Template for a scala project with gradle and heroku support.)
 - [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
@@ -113,3 +120,7 @@ Here are some templates maintained by the developers of the projects.
 - [orhanbalci/akka-http-microservice.g8](https://github.com/orhanbalci/akka-http-microservice.g8) (Akka Http Microservice template)
 - [lloydmeta/seed-scala.g8](https://github.com/lloydmeta/seed-scala.g8)                 (Scala skeleton project w/ Scalatest, Scalafmt, Wartremover, Coursier and scalac options configured)
 - [kurochan/java-seed.g8](https://github.com/kurochan/java-seed.g8)                     (template for a simple hello world app in Java.)
+
+### Searching GitHub
+
+Searching GitHub with [g8](https://github.com/search?o=desc&p=2&q=g8&s=stars&type=Repositories) as keyword, you can discover interesting templates.
