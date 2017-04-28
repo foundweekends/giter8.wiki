@@ -170,4 +170,4 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 ### Searching GitHub
 
-Searching GitHub with [g8](https://github.com/search?o=desc&p=2&q=g8&s=stars&type=Repositories) as keyword, you can discover interesting templates.
+Searching GitHub with [g8](https://github.com/search?o=desc&q=g8&s=stars&type=Repositories) as keyword, you can discover interesting templates.
