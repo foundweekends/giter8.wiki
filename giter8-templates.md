@@ -1,3 +1,30 @@
+### Templates from official sources
+
+Here are some templates maintained by the developers of the projects.
+
+- [scala/scala-seed.g8](https://github.com/scala/scala-seed.g8)                         (Seed template for Scala)
+- [scala/hello-world.g8](https://github.com/scala/hello-world.g8)                       (A template to demonstrate a minimal Scala application)
+- [foundweekends/giter8.g8](https://github.com/foundweekends/giter8.g8)                 (A template for Giter8 templates)
+- [akka/akka-scala-seed.g8](https://github.com/akka/akka-scala-seed.g8)                 (A minimal seed template for an Akka with Scala build
+)
+- [akka/akka-java-seed.g8](https://github.com/akka/akka-java-seed.g8)                   (A minimal seed template for an Akka in Java
+)
+- [akka/hello-akka.g8](https://github.com/akka/hello-akka.g8)                           (Simple Akka application)
+- [playframework/play-scala-seed.g8](https://github.com/playframework/play-scala-seed.g8) (Play Scala Seed Template)
+- [playframework/play-java-seed.g8](https://github.com/playframework/play-java-seed.g8)   (Play Java Seed template)
+- [lagom/lagom-scala.g8](https://github.com/lagom/lagom-scala.g8/)                      (A [Lagom](https://www.lagomframework.com/) Scala seed template for sbt)
+- [lagom/lagom-java.g8](https://github.com/lagom/lagom-java.g8/)                        (A [Lagom](https://www.lagomframework.com/) Java seed template for sbt)
+- [unfiltered/unfiltered.g8](https://github.com/unfiltered/unfiltered.g8)               ([Unfiltered](http://unfiltered.ws/) application)
+- [unfiltered/unfiltered-netty.g8](http://github.com/unfiltered/unfiltered-netty.g8)    ([Unfiltered](http://unfiltered.ws/) with Netty)
+- [unfiltered/unfiltered-war.g8](https://github.com/unfiltered/unfiltered-war.g8)       ([Unfiltered](http://unfiltered.ws/) template to use with servlet containers)
+- [unfiltered/unfiltered-scalate.g8](https://github.com/unfiltered/unfiltered-scalate.g8) ([Unfiltered](http://unfiltered.ws/) with Scalate and Jetty)
+- [unfiltered/unfiltered-gae.g8](https://github.com/unfiltered/unfiltered-gae.g8)       ([Unfiltered](http://unfiltered.ws/) with Google App Engine‎)
+- [unfiltered/unfiltered-oauth-server.g8](https://github.com/unfiltered/unfiltered-oauth-server.g8) ([Unfiltered](http://unfiltered.ws/) OAuth server)
+- [unfiltered/unfiltered-oauth2-server.g8](https://github.com/unfiltered/unfiltered-oauth2-server.g8) ([Unfiltered](http://unfiltered.ws/) OAuth2 server)
+- [scalatra/scalatra-sbt.g8](https://github.com/scalatra/scalatra-sbt.g8)               (Basic Scalatra template using SBT 0.13.x.)
+
+### Other templates
+
 - [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
 - [ferhtaydn/sbt-skeleton.g8](https://github.com/ferhtaydn/sbt-skeleton.g8)             (Simple Sbt & Scala project.)
 - [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8) (Simple scala project with ScalaTest. Very easily configurable!)
@@ -5,7 +32,6 @@
 - [gseitz/android-sbt-project.g8](http://github.com/gseitz/android-sbt-project.g8)      (sbt project for Android)
 - [aafa/rest-android-scala.g8](https://github.com/aafa/rest-android-scala.g8)           (sbt project for Android REST client based on Retrofit with Macroid and Robolectric for testing)
 - [n8han/giter8.g8](http://github.com/n8han/giter8.g8)                                  (sbt project for new giter8 templates)
-- [unfiltered/unfiltered-netty.g8](http://github.com/unfiltered/unfiltered-netty.g8)    (sbt project for Unfiltered with Netty)
 - [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                  (sbt project for Unfiltered with Jetty)
 - [mindcandy/unfiltered-rest-gatling.g8](https://github.com/mindcandy/unfiltered-rest-gatling.g8) (sbt project for Unfiltered with Netty, Gatling load testing, and Specs2)
 - [softprops/chrome-plugin.g8](https://github.com/softprops/chrome-plugin.g8)           (Google Chrome Plugin g8 template)
@@ -14,9 +40,8 @@
 - [giTorto/template-openRefine-extension.g8](https://github.com/giTorto/template-openRefine-extension.g8) (Template to easily get started with an OpenRefine extension.)
 - [chrislewis/basic-project.g8](https://github.com/chrislewis/basic-project.g8)         (bootstrapped sbt project with simple configuration)
 - [philcali/lwjgl-project.g8](https://github.com/philcali/lwjgl.g8)                     (sbt project with LWJGL integration)
-- [pk11/pinky.g8] (https://github.com/pk11/pinky.g8)                                    (sbt project template for pinky projects)
+- [pk11/pinky.g8](https://github.com/pk11/pinky.g8)                                     (sbt project template for pinky projects)
 - [ajhager/libgdx-sbt-project.g8](https://github.com/ajhager/libgdx-sbt-project.g8) (sbt project for libgdx)
-- [scalatra/scalatra-sbt.g8](https://github.com/scalatra/scalatra-sbt.g8)               (Basic Scalatra template using SBT 0.13.x.)
 - [JanxSpirit/scalatra-mongodb.g8](https://github.com/JanxSpirit/scalatra-mongodb.g8)   (template for a web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x)
 - [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
 - [anvie/spray-rest-sbt-0.11.2.g8](https://github.com/anvie/spray-rest-sbt-0.11.2.g8)   (SBT template for Spray Rest Sbt 0.11.2 included eclipse and idea plugins.)
@@ -30,8 +55,6 @@
 - [exu/phalcon.g8.git](https://exu@github.com/exu/phalcon.g8.git)                       (CPhalcon basic template)
 - [jackywyz/sbtweb-app.g8](https://jackywyz@github.com/jackywyz/sbtweb-app.g8.git)      (sbt web project basic template)
 - [mads379/lift-blank.g8](https://github.com/mads379/lift-blank.g8)                     (Liftweb minimalistic project)
-- [typesafehub/scala-sbt.g8](https://github.com/typesafehub/scala-sbt.g8)               (Plain scala project template)
-- [typesafehub/akka-scala-sbt.g8](https://github.com/typesafehub/akka-scala-sbt.g8)     (Akka project template for Scala (and sbt) users)
 - [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
 - [ymasory/sbt-code-quality.g8](https://github.com/ymasory/sbt-code-quality.g8)         (CheckStyle and PMD for Java projects)
 - [ymasory/sbt.g8](https://github.com/ymasory/sbt.g8)                                   (Generic sbt project for projects using GitHub)
@@ -90,4 +113,3 @@
 - [orhanbalci/akka-http-microservice.g8](https://github.com/orhanbalci/akka-http-microservice.g8) (Akka Http Microservice template)
 - [lloydmeta/seed-scala.g8](https://github.com/lloydmeta/seed-scala.g8)                 (Scala skeleton project w/ Scalatest, Scalafmt, Wartremover, Coursier and scalac options configured)
 - [kurochan/java-seed.g8](https://github.com/kurochan/java-seed.g8)                     (template for a simple hello world app in Java.)
-- [lagom/lagom-java.g8](https://github.com/lagom/lagom-java.g8/)                        (A [Lagom](https://www.lagomframework.com/) Java seed template for sbt)
