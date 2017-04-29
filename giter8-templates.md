@@ -67,7 +67,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 ## Third-party and/or old templates
 
-Giter8 has been around since 2010, so some templates are fairly new while others are outdated.
+Giter8 has been around since 2010, so some templates are fairly new while others are outdated. We've put last updated year one some of them.
 
 #### Play
 
@@ -76,41 +76,33 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
 - [lloydmeta/ctdi-play.g8](https://github.com/lloydmeta/ctdi-play.g8)                   (Compile-time DI Play template. Includes test harnesses.)
 - [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8)                   (A template for a really slim Play app that is almost Sinatra-like.)
-- [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) (Play 2.1 application. Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
-- [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) (Scala, Play, macwire and reactive mongo)
-- [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8)       (Play Framework with Twitter Bootstrap (Java))
+- [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) (**2014**. Play 2.3, Scala, macwire and reactive mongo)
+- [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8)       (**2014**. Play 2.2, Java, with Twitter Bootstrap)
+- [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) (**2013**. Play 2.1 application. Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
 
 #### Akka
 
 - [orhanbalci/akka-http-microservice.g8](https://github.com/orhanbalci/akka-http-microservice.g8) (Akka Http Microservice template)
 - [silvaren/akka-http.g8](https://github.com/silvaren/akka-http.g8)                     (Akka HTTP microservice with easy start/stop controls)
-- [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8)             (A modern (2014) template for Scala Akka projects with sbt)
-- [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
 - [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8)   (very simple and minimal akka-scala template)
-
-#### Finagle
-
-- [bneil/finch-skeleton.g8](https://github.com/bneil/finch-skeleton.g8)                 (A project that centers on finagle/finch using circe, scalaz, scalacheck and shapeless)
-- [jeffling/sbt-finagle.g8](https://github.com/jeffling/sbt-finagle.g8)                 (Finagle Thrift template (with scrooge) with subprojects for the interface and server for easy deploying and publishing.)
-- [MasseGuillaume/scrooge.g8](https://github.com/MasseGuillaume/scrooge.g8)             (another template for Finagle Thrift using Scrooge)
-- [snowdale/finagle-thrift.g8](https://github.com/snowdale/finagle-thrift.g8)           (xsbt template for Finagle Thrift app using Scrooge.)
+- [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
+- [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8)             (**2014**. Akka 2.2, Scala)
 
 #### Android / mobile
 
-- [ajhager/libgdx-sbt-project.g8](https://github.com/ajhager/libgdx-sbt-project.g8)     (sbt project for developing Scala games using libGDX)
 - [aafa/rest-android-scala.g8](https://github.com/aafa/rest-android-scala.g8)           (sbt project for Android REST client based on Retrofit with Macroid and Robolectric for testing)
-- [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (Template for MikMikuStudio(Android version).)
-- [gseitz/android-sbt-project.g8](http://github.com/gseitz/android-sbt-project.g8)      (sbt project for Android)
-- [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
+- [ajhager/libgdx-sbt-project.g8](https://github.com/ajhager/libgdx-sbt-project.g8)     (**2014**. sbt project for developing Scala games using libGDX)
+- [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (**2013**. Template for MikMikuStudio(Android version).)
+- [gseitz/android-sbt-project.g8](http://github.com/gseitz/android-sbt-project.g8)      (**2011**. sbt project for Android)
 
 #### Unfiltered
 
 - [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8)                         (Unfiltered heroku)
-- [akollegger/unfiltered-neo4j-on-heroku.g8](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) (Unfiltered, dispatch to Neo4j, host on Heroku)
-- [chrislewis/unfiltered-gae.g8](http://github.com/chrislewis/unfiltered-gae.g8)                          (sbt project for Unfiltered on Google App Engine)
-- [davececere/unfiltered-squeryl-war.g8](https://github.com/davececere/unfiltered-squeryl-war.g8)         (Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact)
-- [mindcandy/unfiltered-rest-gatling.g8](https://github.com/mindcandy/unfiltered-rest-gatling.g8)         (sbt project for Unfiltered with Netty, Gatling load testing, and Specs2)
-- [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                                    (sbt project for Unfiltered with Jetty)
+- [davececere/unfiltered-squeryl-war.g8](https://github.com/davececere/unfiltered-squeryl-war.g8)         (**2013**. Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact)
+- [akollegger/unfiltered-neo4j-on-heroku.g8](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) (**2012**. Unfiltered, dispatch to Neo4j, host on Heroku)
+- [mindcandy/unfiltered-rest-gatling.g8](https://github.com/mindcandy/unfiltered-rest-gatling.g8)         (**2012** .sbt project for Unfiltered with Netty, Gatling load testing, and Specs2)
+- [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                                    (**2012**. sbt project for Unfiltered with Jetty)
+- [chrislewis/unfiltered-gae.g8](http://github.com/chrislewis/unfiltered-gae.g8)                          (**2011**. sbt project for Unfiltered on Google App Engine)
 
 #### Others
 
@@ -121,6 +113,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [anvie/multiproject.g8](https://github.com/anvie/multiproject.g8)                     (Template for multi project sbt)
 - [anvie/sbt-simple-project.g8](https://github.com/anvie/sbt-simple-project.g8)         (Template for creating simple sbt project (single project).)
 - [anvie/spray-rest-sbt-0.11.2.g8](https://github.com/anvie/spray-rest-sbt-0.11.2.g8)   (SBT template for Spray Rest Sbt 0.11.2 included eclipse and idea plugins.)
+- [bneil/finch-skeleton.g8](https://github.com/bneil/finch-skeleton.g8)                 (A project that centers on finagle/finch using circe, scalaz, scalacheck and shapeless)
 - [bsamaripa/http4s.g8](https://github.com/bsamaripa/http4s.g8)                         (A simple [http4s](https://github.com/http4s/http4s) template)
 - [chototsu/mmstempl.g8](https://github.com/chototsu/mmstempl.g8)                       (Template for MikMikuStudio.)
 - [chriscoffey/multi-project.g8](https://github.com/chriscoffey/multi-project.g8)       (A multi-project build with packaging and dependencies)
@@ -139,6 +132,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [imarios/frameless.g8](https://github.com/imarios/frameless.g8)                       (A simple [frameless](https://github.com/adelbertc/frameless) template to start with more expressive types for [Spark](https://github.com/apache/spark))
 - [jackywyz/sbtweb-app.g8](https://github.com/jackywyz/sbtweb-app.g8)                   (sbt web project basic template)
 - [JanxSpirit/scalatra-mongodb.g8](https://github.com/JanxSpirit/scalatra-mongodb.g8)   (template for a web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x)
+- [jeffling/sbt-finagle.g8](https://github.com/jeffling/sbt-finagle.g8)                 (**2013**. Finagle Thrift template (with scrooge) with subprojects for the interface and server for easy deploying and publishing.)
 - [jimschubert/finatra-app.g8](https://github.com/jimschubert/finatra-app.g8)           (A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra)
 - [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8)                   (A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager)
 - [joescii/presentera.g8](https://github.com/joescii/presentera.g8)                     (A template for making awesome presentations with Presentera)
