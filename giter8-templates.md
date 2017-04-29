@@ -104,12 +104,18 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [MasseGuillaume/scrooge.g8](https://github.com/MasseGuillaume/scrooge.g8)             (another template for Finagle Thrift using Scrooge)
 - [snowdale/finagle-thrift.g8](https://github.com/snowdale/finagle-thrift.g8)           (xsbt template for Finagle Thrift app using Scrooge.)
 
+#### Android / mobile
+
+- [ajhager/libgdx-sbt-project.g8](https://github.com/ajhager/libgdx-sbt-project.g8)     (sbt project for developing Scala games using libGDX)
+- [aafa/rest-android-scala.g8](https://github.com/aafa/rest-android-scala.g8)           (sbt project for Android REST client based on Retrofit with Macroid and Robolectric for testing)
+- [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (Template for MikMikuStudio(Android version).)
+- [gseitz/android-sbt-project.g8](http://github.com/gseitz/android-sbt-project.g8)      (sbt project for Android)
+- [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
+
 #### Others
 
-- [aafa/rest-android-scala.g8](https://github.com/aafa/rest-android-scala.g8)           (sbt project for Android REST client based on Retrofit with Macroid and Robolectric for testing)
 - [adinapoli/sbt-revolver.g8](https://github.com/adinapoli/scala-sbt-revolver.g8)       (Generic sbt project with sbt-revolver)
 - [adinapoli/scalaz-revolver.g8](https://github.com/adinapoli/scalaz-revolver.g8.git)   (Generic sbt project with scalaz 7 and sbt-revolver)
-- [ajhager/libgdx-sbt-project.g8](https://github.com/ajhager/libgdx-sbt-project.g8) (sbt project for libgdx)
 - [akiomik/sbt-plugin.g8](https://github.com/akiomik/sbt-plugin.g8)                     (A template for sbt plugins)
 - [akiomik/scala-migrations.g8](https://github.com/akiomik/scala-migrations.g8)         (A template for sbt projects using [scala-migrations](https://code.google.com/p/scala-migrations/).)
 - [anvie/multiproject.g8](https://github.com/anvie/multiproject.g8)                     (Template for multi project sbt)
@@ -117,7 +123,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [anvie/spray-rest-sbt-0.11.2.g8](https://github.com/anvie/spray-rest-sbt-0.11.2.g8)   (SBT template for Spray Rest Sbt 0.11.2 included eclipse and idea plugins.)
 - [bsamaripa/http4s.g8](https://github.com/bsamaripa/http4s.g8)                         (A simple [http4s](https://github.com/http4s/http4s) template)
 - [chototsu/mmstempl.g8](https://github.com/chototsu/mmstempl.g8)                       (Template for MikMikuStudio.)
-- [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (Template for MikMikuStudio(Android version).)
 - [chriscoffey/multi-project.g8](https://github.com/chriscoffey/multi-project.g8)       (A multi-project build with packaging and dependencies)
 - [chrislewis/basic-project.g8](https://github.com/chrislewis/basic-project.g8)         (bootstrapped sbt project with simple configuration)
 - [codesolid/cassandra.g8](https://github.com/codesolid/cassandra.g8)                   (giter8 project featuring Cassandra in a simple ScalaTest project, with TypeSafe configuration)
@@ -130,7 +135,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [ferhtaydn/sbt-skeleton.g8](https://github.com/ferhtaydn/sbt-skeleton.g8)             (Simple Sbt & Scala project.)
 - [gfrison/proto-app.g8](https://github.com/gfrison/proto-app.g8)                       (archetype of any Java or Groovy standalone application based on Spring (Grails DSL) and Gradle)
 - [giTorto/template-openRefine-extension.g8](https://github.com/giTorto/template-openRefine-extension.g8) (Template to easily get started with an OpenRefine extension.)
-- [gseitz/android-sbt-project.g8](http://github.com/gseitz/android-sbt-project.g8)      (sbt project for Android)
 - [harshad-deo/sbtbase.g8](https://github.com/harshad-deo/sbtbase.g8)                   (Sbt project with linting, code formatting and a few useful plugins)
 - [imarios/frameless.g8](https://github.com/imarios/frameless.g8)                       (A simple [frameless](https://github.com/adelbertc/frameless) template to start with more expressive types for [Spark](https://github.com/apache/spark))
 - [jackywyz/sbtweb-app.g8](https://github.com/jackywyz/sbtweb-app.g8)                   (sbt web project basic template)
@@ -162,7 +166,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
 - [semberal/slick-sbt-project.g8](https://github.com/semberal/slick-sbt-project.g8)     (A template for Slick database access library with BoneCP connection pool and Typesafe config)
 - [softprops/chrome-plugin.g8](https://github.com/softprops/chrome-plugin.g8)           (Google Chrome Plugin g8 template)
-- [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
 - [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8)         (A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna))
 - [temon/griya-basic.g8](https://github.com/temon/griya-basic.g8)                       (A template for start your liftweb project with spec2)
 - [tillrohrmann/flink-project.g8](https://github.com/tillrohrmann/flink-project.g8)     (A template for creating a [Flink](http://flink.apache.org) project.)
