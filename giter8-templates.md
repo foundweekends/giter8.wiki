@@ -73,21 +73,12 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 - [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Angular2 Typescript application)
 - [ict-group/ict-play-template.g8](https://github.com/ict-group/ict-play-template.g8)   (A Play, Scalikejdbc, Swagger REST CRUD template)
+- [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
 - [lloydmeta/ctdi-play.g8](https://github.com/lloydmeta/ctdi-play.g8)                   (Compile-time DI Play template. Includes test harnesses.)
 - [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8)                   (A template for a really slim Play app that is almost Sinatra-like.)
-- [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) (Template for a ready to go Play Framework 2.1 application.  Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
-- [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) (giter8 template project for team who wants to use Scala, Play, macwire and reactive mongo)
-- [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8)       (A template for Play Framework with Twitter Bootstrap (Java))
-- [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
-
-#### Unfiltered
-
-- [akollegger/unfiltered-neo4j-on-heroku.g8](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) (Unfiltered, dispatch to Neo4j, host on Heroku)
-- [chrislewis/unfiltered-gae.g8](http://github.com/chrislewis/unfiltered-gae.g8)        (sbt project for Unfiltered on Google App Engine)
-- [davececere/unfiltered-squeryl-war.g8](https://github.com/davececere/unfiltered-squeryl-war.g8)         (Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact)
-- [mindcandy/unfiltered-rest-gatling.g8](https://github.com/mindcandy/unfiltered-rest-gatling.g8) (sbt project for Unfiltered with Netty, Gatling load testing, and Specs2)
-- [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                  (sbt project for Unfiltered with Jetty)
-- [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8)       (unfiltered heroku giter8 template)
+- [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) (Play 2.1 application. Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
+- [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) (Scala, Play, macwire and reactive mongo)
+- [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8)       (Play Framework with Twitter Bootstrap (Java))
 
 #### Akka
 
@@ -111,6 +102,15 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (Template for MikMikuStudio(Android version).)
 - [gseitz/android-sbt-project.g8](http://github.com/gseitz/android-sbt-project.g8)      (sbt project for Android)
 - [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
+
+#### Unfiltered
+
+- [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8)                         (Unfiltered heroku)
+- [akollegger/unfiltered-neo4j-on-heroku.g8](https://github.com/akollegger/unfiltered-neo4j-on-heroku.g8) (Unfiltered, dispatch to Neo4j, host on Heroku)
+- [chrislewis/unfiltered-gae.g8](http://github.com/chrislewis/unfiltered-gae.g8)                          (sbt project for Unfiltered on Google App Engine)
+- [davececere/unfiltered-squeryl-war.g8](https://github.com/davececere/unfiltered-squeryl-war.g8)         (Full persistent REST api of a single resource. SBT, Scala, Unfiltered, Squeryl, .war build artifact)
+- [mindcandy/unfiltered-rest-gatling.g8](https://github.com/mindcandy/unfiltered-rest-gatling.g8)         (sbt project for Unfiltered with Netty, Gatling load testing, and Specs2)
+- [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                                    (sbt project for Unfiltered with Jetty)
 
 #### Others
 
