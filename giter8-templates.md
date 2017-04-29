@@ -79,6 +79,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Angular2 Typescript application)
 - [ict-group/ict-play-template.g8](https://github.com/ict-group/ict-play-template.g8)   (A Play, Scalikejdbc, Swagger REST CRUD template)
 - [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
+- [guardian/scala-play.g8](https://github.com/guardian/scala-play.g8)                   (Play g8 template)
 - [lloydmeta/ctdi-play.g8](https://github.com/lloydmeta/ctdi-play.g8)                   (Compile-time DI Play template. Includes test harnesses.)
 - [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8)                   (A slim Play app that is almost Sinatra-like.)
 - [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) (**2014**. Play 2.3, Scala, macwire and reactive mongo)
@@ -106,6 +107,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 #### Android / mobile
 
+- [taisukeoe/android-pfn-app.g8](https://github.com/taisukeoe/android-pfn-app.g8)       (Android project in Scala with pfn/android-sdk-plugin)
 - [aafa/rest-android-scala.g8](https://github.com/aafa/rest-android-scala.g8)           (sbt project for Android REST client based on Retrofit with Macroid and Robolectric for testing)
 - [ajhager/libgdx-sbt-project.g8](https://github.com/ajhager/libgdx-sbt-project.g8)     (**2014**. sbt project for developing Scala games using libGDX)
 - [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (**2013**. Template for MikMikuStudio(Android version).)
@@ -120,6 +122,14 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                                    (**2012**. sbt project for Unfiltered with Jetty)
 - [chrislewis/unfiltered-gae.g8](http://github.com/chrislewis/unfiltered-gae.g8)                          (**2011**. sbt project for Unfiltered on Google App Engine)
 
+#### Scalatra
+
+- [takezoe/scalatra-twirl.g8](https://github.com/takezoe/scalatra-twirl.g8)             (A web application using Scalatra with Twirl template)
+- [takezoe/scalatra-scalajs.g8](https://github.com/takezoe/scalatra-scalajs.g8)         (A application using Scalatra and Scala.js)
+- [dkrieg/scalatra-angularjs-seed.g8](https://github.com/dkrieg/scalatra-angularjs-seed.g8.git)           (**2013**. Template for web app with Scalatra, AngularJS, AngularUI-Boostrap, CoffeeScript, Less, Jasmine, Scala 2.10.0, sbt 0.12.2.)
+- [JanxSpirit/scalatra-mongodb.g8](https://github.com/JanxSpirit/scalatra-mongodb.g8)   (**2012**. A web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x)
+- [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8)       (**2012**. sbt, Scalatra, Squeryl with usage samples, includes several plugins)
+
 #### Lift
 
 - [eltimn/lift-mongo.g8](https://github.com/eltimn/lift-mongo.g8)                       (Template to get a Lift-MongoDB webapp up and running quickly.)
@@ -128,6 +138,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 #### Base templates / ScalaTest / Specs2
 
+- [aafa/bintray-sbt-template.g8](https://github.com/aafa/bintray-sbt-template.g8)       (A Bintray sbt project)
 - [anvie/multiproject.g8](https://github.com/anvie/multiproject.g8)                     (A multi project sbt)
 - [anvie/sbt-simple-project.g8](https://github.com/anvie/sbt-simple-project.g8)         (A simple sbt build with a single project.)
 - [chriscoffey/multi-project.g8](https://github.com/chriscoffey/multi-project.g8)       (A multi-project build with packaging and dependencies)
@@ -155,23 +166,23 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [bneil/finch-skeleton.g8](https://github.com/bneil/finch-skeleton.g8)                 (A project that centers on finagle/finch using circe, scalaz, scalacheck and shapeless)
 - [bsamaripa/http4s.g8](https://github.com/bsamaripa/http4s.g8)                         (A simple [http4s](https://github.com/http4s/http4s) template)
 - [edinhodzic/kyriakos-rest-micro-service-spray.g8](https://github.com/edinhodzic/kyriakos-rest-micro-service-spray.g8) (REST CRUD microservice based on Sbt, Spray, MongoDb, Kamon metrics)
+- [guardian/scala-aws-lambda.g8](https://github.com/guardian/scala-aws-lambda.g8)       (Scala AWS lambda g8 template)
 - [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8)                   (A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager)
 - [joescii/presentera.g8](https://github.com/joescii/presentera.g8)                     (A template for making awesome presentations with Presentera)
+- [jmhofer/scalatron-bot.g8](https://github.com/jmhofer/scalatron-bot.g8)               (A template for Scalatron bots.)
 - [julien-truffaut/presentation.g8](https://github.com/julien-truffaut/presentation.g8) (A template using tut and remark.js)
 - [mefellows/respite-sbt.g8](https://github.com/mefellows/respite-sbt.g8)               (sbt project for the [Respite](https://github.com/mefellows/respite) REST micro-framework)
+- [polymorphic/gatling-simulation-template.g8](https://github.com/polymorphic/gatling-simulation-template.g8) (Gatling simulations)
 - [ripla/vaadin-scala.g8](https://github.com/ripla/vaadin-scala.g8)                     (Template to easily get started with a Scala Vaadin project using the Scaladin add-on.)
 - [anvie/spray-rest-sbt-0.11.2.g8](https://github.com/anvie/spray-rest-sbt-0.11.2.g8)   (**2012**. sbt template for Spray Rest sbt 0.11.2 included eclipse and idea plugins.)
 - [chototsu/mmstempl.g8](https://github.com/chototsu/mmstempl.g8)                       (**2013**. Template for MikMikuStudio.)
 - [codesolid/cassandra.g8](https://github.com/codesolid/cassandra.g8)                   (**2014**. giter8 project featuring Cassandra in a simple ScalaTest project, with TypeSafe configuration)
-- [dkrieg/scalatra-angularjs-seed.g8](https://github.com/dkrieg/scalatra-angularjs-seed.g8.git)           (**2013**. Template for web app with Scalatra, AngularJS, AngularUI-Boostrap, CoffeeScript, Less, Jasmine, Scala 2.10.0, sbt 0.12.2.)
 - [exu/phalcon.g8.git](https://exu@github.com/exu/phalcon.g8.git)                       (**2012**. CPhalcon basic template)
 - [gfrison/proto-app.g8](https://github.com/gfrison/proto-app.g8)                       (**2013**. Archetype of any Java or Groovy standalone application based on Spring (Grails DSL) and Gradle)
 - [giTorto/template-openRefine-extension.g8](https://github.com/giTorto/template-openRefine-extension.g8) (**2014**. Template to easily get started with an OpenRefine extension.)
 - [jackywyz/sbtweb-app.g8](https://github.com/jackywyz/sbtweb-app.g8)                   (**2014**. sbt web project basic template)
-- [JanxSpirit/scalatra-mongodb.g8](https://github.com/JanxSpirit/scalatra-mongodb.g8)   (**2012**. A web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x)
 - [jeffling/sbt-finagle.g8](https://github.com/jeffling/sbt-finagle.g8)                 (**2013**. Finagle Thrift template (with scrooge) with subprojects for the interface and server for easy deploying and publishing.)
 - [jimschubert/finatra-app.g8](https://github.com/jimschubert/finatra-app.g8)           (**2014**. A template for a Finatra 1.5.3 Application using the bower/Bootstrap template provided by Finatra)
-- [jrevault/scalatra-squeryl.g8](https://github.com/jrevault/scalatra-squeryl.g8)       (**2012**. sbt, Scalatra, Squeryl with usage samples, includes several plugins)
 - [jrudolph/scalac-plugin.g8](http://github.com/jrudolph/scalac-plugin.g8)              (**2012**. sbt project for Scala Compiler Plugins)
 - [marceloemanoel/gradle-plugin-template.g8](https://github.com/marceloemanoel/gradle-plugin-template.g8) (**2013**. Gradle plugin template with info for deploying to Maven Central.)
 - [matlockx/simple-gradle-scala.g8](https://github.com/matlockx/simple-gradle-scala.g8) (**2013**. A Scala project with Gradle and Heroku support.)
