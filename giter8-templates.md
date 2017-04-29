@@ -157,6 +157,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
 - [semberal/slick-sbt-project.g8](https://github.com/semberal/slick-sbt-project.g8)     (A template for Slick database access library with BoneCP connection pool and Typesafe config)
 - [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8)   (very simple and minimal akka-scala template)
+- [silvaren/akka-http.g8](https://github.com/silvaren/akka-http.g8)                     (Akka HTTP microservice with easy start/stop controls)
 - [softprops/chrome-plugin.g8](https://github.com/softprops/chrome-plugin.g8)           (Google Chrome Plugin g8 template)
 - [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
 - [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8)         (A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna))
