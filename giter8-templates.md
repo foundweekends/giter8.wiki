@@ -35,6 +35,10 @@ Here are some templates maintained by the developers of the projects that are up
 - [scala-native/scala-native.g8](https://github.com/scala-native/scala-native.g8)       (Scala Native)
 - [scala-native/sbt-crossproject.g8](https://github.com/scala-native/sbt-crossproject.g8) (sbt-crosspoject)
 
+#### Scalafix
+
+- [olafurpg/scalafix.g8](https://github.com/olafurpg/scalafix.g8)                       (Template to start with scalafix rewrite development)
+
 #### http4s
 
 - [http4s/http4s.g8](https://github.com/http4s/http4s.g8)                               (http4s services)
@@ -52,6 +56,10 @@ Here are some templates maintained by the developers of the projects that are up
 #### Scalatra
 
 - [scalatra/scalatra-sbt.g8](https://github.com/scalatra/scalatra-sbt.g8)               (Basic Scalatra template using SBT 0.13.x.)
+
+#### Spark Job Server
+
+- [spark-jobserver/spark-jobserver.g8](https://github.com/spark-jobserver/spark-jobserver.g8) (Template for Spark Jobserver)
 
 #### lift-ng
 
@@ -147,6 +155,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8) (A simple Scala project with ScalaTest.)
 - [ferhtaydn/sbt-skeleton.g8](https://github.com/ferhtaydn/sbt-skeleton.g8)             (A simple sbt Scala project with ScalaTest and ScalaCheck.)
 - [harshad-deo/sbtbase.g8](https://github.com/harshad-deo/sbtbase.g8)                   (sbt project with linting, code formatting and a few useful plugins)
+- [j5ik2o/sbt-with-scalafmt.g8](https://github.com/j5ik2o/sbt-with-scalafmt.g8)         (sbt with Scalafmt)
 - [kurochan/java-seed.g8](https://github.com/kurochan/java-seed.g8)                     (A simple hello world app in Java.)
 - [lewismj/sbt-library-template.g8](https://github.com/lewismj/sbt-library-template.g8) (A simple library project with assembly (Scala 2.12, no use of Build.scala))
 - [lewismj/sbt-template.g8](https://github.com/lewismj/sbt-template.g8)                 (Multi-module project with application (Scala 2.12, no use of Build.scala))
