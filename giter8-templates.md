@@ -69,6 +69,11 @@ Here are some templates maintained by the developers of the projects that are up
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated. We've put last updated year on some of them (e.g. **2012**).
 
+#### sbt plugin
+
+- [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
+- [akiomik/sbt-plugin.g8](https://github.com/akiomik/sbt-plugin.g8)                     (**2013**. A template for sbt plugins)
+
 #### Play
 
 - [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Angular2 Typescript application)
@@ -139,9 +144,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [pmandera/basic-scala-project.g8](https://github.com/pmandera/basic-scala-project.g8) (Simple scala project. Fork of [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8) using specs2 instead of ScalaTest.)
 - [ripla/vaadin-scala.g8](https://github.com/ripla/vaadin-scala.g8)                     (Template to easily get started with a Scala Vaadin project using the Scaladin add-on.)
 - [rlazoti/scala-sbt.g8](https://github.com/rlazoti/scala-sbt.g8)                       (Template for app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.)
-- [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
 - [adinapoli/sbt-revolver.g8](https://github.com/adinapoli/scala-sbt-revolver.g8)       (**2012**. Generic sbt project with sbt-revolver)
-- [akiomik/sbt-plugin.g8](https://github.com/akiomik/sbt-plugin.g8)                     (**2013**. A template for sbt plugins)
 - [akiomik/scala-migrations.g8](https://github.com/akiomik/scala-migrations.g8)         (**2013**. A template for sbt projects using [scala-migrations](https://code.google.com/p/scala-migrations/).)
 - [anvie/spray-rest-sbt-0.11.2.g8](https://github.com/anvie/spray-rest-sbt-0.11.2.g8)   (**2012**. sbt template for Spray Rest sbt 0.11.2 included eclipse and idea plugins.)
 - [chototsu/mmstempl.g8](https://github.com/chototsu/mmstempl.g8)                       (**2013**. Template for MikMikuStudio.)
