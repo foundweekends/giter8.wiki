@@ -10,7 +10,7 @@ Here are some templates maintained by the developers of the projects that are up
 #### Scala
 
 - [scala/scala-seed.g8](https://github.com/scala/scala-seed.g8)                         (Seed template for Scala)
-- [scala/hello-world.g8](https://github.com/scala/hello-world.g8)                       (A template to demonstrate a minimal Scala application)
+- [scala/hello-world.g8](https://github.com/scala/hello-world.g8)                       (A minimal Scala application)
 
 #### Akka
 
@@ -75,7 +75,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [ict-group/ict-play-template.g8](https://github.com/ict-group/ict-play-template.g8)   (A Play, Scalikejdbc, Swagger REST CRUD template)
 - [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
 - [lloydmeta/ctdi-play.g8](https://github.com/lloydmeta/ctdi-play.g8)                   (Compile-time DI Play template. Includes test harnesses.)
-- [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8)                   (A template for a really slim Play app that is almost Sinatra-like.)
+- [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8)                   (A slim Play app that is almost Sinatra-like.)
 - [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8) (**2014**. Play 2.3, Scala, macwire and reactive mongo)
 - [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8)       (**2014**. Play 2.2, Java, with Twitter Bootstrap)
 - [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8) (**2013**. Play 2.1 application. Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
@@ -87,6 +87,12 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8)   (very simple and minimal akka-scala template)
 - [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
 - [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8)             (**2014**. Akka 2.2, Scala)
+
+#### Fast data / Spark / Flink
+
+- [imarios/frameless.g8](https://github.com/imarios/frameless.g8)                       (A simple [frameless](https://github.com/adelbertc/frameless) template to start with more expressive types for [Spark](https://github.com/apache/spark))
+- [tillrohrmann/flink-project.g8](https://github.com/tillrohrmann/flink-project.g8)     ([Flink](http://flink.apache.org) project.)
+- [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) ([Spark](https://spark.incubator.apache.org/) basic project.)
 
 #### Android / mobile
 
@@ -129,7 +135,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [gfrison/proto-app.g8](https://github.com/gfrison/proto-app.g8)                       (archetype of any Java or Groovy standalone application based on Spring (Grails DSL) and Gradle)
 - [giTorto/template-openRefine-extension.g8](https://github.com/giTorto/template-openRefine-extension.g8) (Template to easily get started with an OpenRefine extension.)
 - [harshad-deo/sbtbase.g8](https://github.com/harshad-deo/sbtbase.g8)                   (Sbt project with linting, code formatting and a few useful plugins)
-- [imarios/frameless.g8](https://github.com/imarios/frameless.g8)                       (A simple [frameless](https://github.com/adelbertc/frameless) template to start with more expressive types for [Spark](https://github.com/apache/spark))
 - [jackywyz/sbtweb-app.g8](https://github.com/jackywyz/sbtweb-app.g8)                   (sbt web project basic template)
 - [JanxSpirit/scalatra-mongodb.g8](https://github.com/JanxSpirit/scalatra-mongodb.g8)   (template for a web application using Scalatra, Casbah and MongoDB - builds with SBT 0.11.x)
 - [jeffling/sbt-finagle.g8](https://github.com/jeffling/sbt-finagle.g8)                 (**2013**. Finagle Thrift template (with scrooge) with subprojects for the interface and server for easy deploying and publishing.)
@@ -149,7 +154,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [mefellows/respite-sbt.g8](https://github.com/mefellows/respite-sbt.g8)               (SBT project for the [Respite](https://github.com/mefellows/respite) REST micro-framework)
 - [n8han/giter8.g8](http://github.com/n8han/giter8.g8)                                  (sbt project for new giter8 templates)
 - [non/caliper.g8](https://github.com/non/caliper.g8)                                   (Template for writing micro-benchmarks using Caliper.)
-- [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) (A template for creating [Spark](https://spark.incubator.apache.org/) basic project.)
 - [omphe/ansible_project.g8](https://github.com/omphe/ansible_project.g8)               (A template for [Ansible](http://www.ansible.com/home) projects according to [best-practice directory layouts](http://docs.ansible.com/playbooks_best_practices.html#directory-layout))
 - [omphe/cr_scala_cli.g8](https://github.com/omphe/cr_scala_cli.g8)                     (Simple Scala CLI app template with Scallop option handling)
 - [philcali/lwjgl-project.g8](https://github.com/philcali/lwjgl.g8)                     (sbt project with LWJGL integration)
@@ -162,7 +166,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [softprops/chrome-plugin.g8](https://github.com/softprops/chrome-plugin.g8)           (Google Chrome Plugin g8 template)
 - [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8)         (A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna))
 - [temon/griya-basic.g8](https://github.com/temon/griya-basic.g8)                       (A template for start your liftweb project with spec2)
-- [tillrohrmann/flink-project.g8](https://github.com/tillrohrmann/flink-project.g8)     (A template for creating a [Flink](http://flink.apache.org) project.)
 - [tysonjh/scalaMacro.g8](https://github.com/tysonjh/scalaMacro.g8)                     (A template for Scala Macros using the Macro Paradise plugin.)
 - [tysonjh/sprayTwirlTemplate.g8](https://github.com/tysonjh/sprayTwirlTemplate.g8)     (A template for spray-can with twirl, templating, assembly, revolver (Scala))
 - [vdemeester/java-mvn-vaadin.g8](https://github.com/vdemeester/java-mvn-vaadin.g8.git) (Maven Java project with vaadin dependencies)
