@@ -89,6 +89,14 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [softprops/unfiltered.g8](http://github.com/softprops/unfiltered.g8)                  (sbt project for Unfiltered with Jetty)
 - [xuwei-k/unfiltered-heroku.g8](https://github.com/xuwei-k/unfiltered-heroku.g8)       (unfiltered heroku giter8 template)
 
+#### Akka
+
+- [orhanbalci/akka-http-microservice.g8](https://github.com/orhanbalci/akka-http-microservice.g8) (Akka Http Microservice template)
+- [silvaren/akka-http.g8](https://github.com/silvaren/akka-http.g8)                     (Akka HTTP microservice with easy start/stop controls)
+- [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8)             (A modern (2014) template for Scala Akka projects with sbt)
+- [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
+- [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8)   (very simple and minimal akka-scala template)
+
 #### Finagle
 
 - [bneil/finch-skeleton.g8](https://github.com/bneil/finch-skeleton.g8)                 (A project that centers on finagle/finch using circe, scalaz, scalacheck and shapeless)
@@ -108,7 +116,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [anvie/sbt-simple-project.g8](https://github.com/anvie/sbt-simple-project.g8)         (Template for creating simple sbt project (single project).)
 - [anvie/spray-rest-sbt-0.11.2.g8](https://github.com/anvie/spray-rest-sbt-0.11.2.g8)   (SBT template for Spray Rest Sbt 0.11.2 included eclipse and idea plugins.)
 - [bsamaripa/http4s.g8](https://github.com/bsamaripa/http4s.g8)                         (A simple [http4s](https://github.com/http4s/http4s) template)
-- [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8)             (A modern (2014) template for Scala Akka projects with sbt)
 - [chototsu/mmstempl.g8](https://github.com/chototsu/mmstempl.g8)                       (Template for MikMikuStudio.)
 - [chototsu/mmstemplandroid.g8](https://github.com/chototsu/mmstemplandroid.g8)         (Template for MikMikuStudio(Android version).)
 - [chriscoffey/multi-project.g8](https://github.com/chriscoffey/multi-project.g8)       (A multi-project build with packaging and dependencies)
@@ -142,13 +149,11 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [marceloemanoel/gradle-plugin-template.g8](https://github.com/marceloemanoel/gradle-plugin-template.g8) (Gradle plugin  template with info for deploy at maven central.)
 - [matlockx/simple-gradle-scala.g8](https://github.com/matlockx/simple-gradle-scala.g8) (Template for a scala project with gradle and heroku support.)
 - [mefellows/respite-sbt.g8](https://github.com/mefellows/respite-sbt.g8)               (SBT project for the [Respite](https://github.com/mefellows/respite) REST micro-framework)
-- [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
 - [n8han/giter8.g8](http://github.com/n8han/giter8.g8)                                  (sbt project for new giter8 templates)
 - [non/caliper.g8](https://github.com/non/caliper.g8)                                   (Template for writing micro-benchmarks using Caliper.)
 - [nttdata-oss/basic-spark-project.g8](https://github.com/nttdata-oss/basic-spark-project.g8) (A template for creating [Spark](https://spark.incubator.apache.org/) basic project.)
 - [omphe/ansible_project.g8](https://github.com/omphe/ansible_project.g8)               (A template for [Ansible](http://www.ansible.com/home) projects according to [best-practice directory layouts](http://docs.ansible.com/playbooks_best_practices.html#directory-layout))
 - [omphe/cr_scala_cli.g8](https://github.com/omphe/cr_scala_cli.g8)                     (Simple Scala CLI app template with Scallop option handling)
-- [orhanbalci/akka-http-microservice.g8](https://github.com/orhanbalci/akka-http-microservice.g8) (Akka Http Microservice template)
 - [philcali/lwjgl-project.g8](https://github.com/philcali/lwjgl.g8)                     (sbt project with LWJGL integration)
 - [pk11/pinky.g8](https://github.com/pk11/pinky.g8)                                     (sbt project template for pinky projects)
 - [pmandera/basic-scala-project.g8](https://github.com/pmandera/basic-scala-project.g8) (Simple scala project. Fork of [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8) using specs2 instead of ScalaTest.)
@@ -156,8 +161,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [rlazoti/scala-sbt.g8](https://github.com/rlazoti/scala-sbt.g8)                       (Template for app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.)
 - [sbt/sbt-autoplugin.g8](https://github.com/sbt/sbt-autoplugin.g8)                     (sbt 0.13.5+ AutoPlugin)
 - [semberal/slick-sbt-project.g8](https://github.com/semberal/slick-sbt-project.g8)     (A template for Slick database access library with BoneCP connection pool and Typesafe config)
-- [shigemk2/minimal-akka-scala.g8](https://github.com/shigemk2/minimal-akka-scala.g8)   (very simple and minimal akka-scala template)
-- [silvaren/akka-http.g8](https://github.com/silvaren/akka-http.g8)                     (Akka HTTP microservice with easy start/stop controls)
 - [softprops/chrome-plugin.g8](https://github.com/softprops/chrome-plugin.g8)           (Google Chrome Plugin g8 template)
 - [tabbykitten/android-scala-app.g8](https://github.com/tabbykitten/android-scala-app.g8) (SBT template for Android in Scala, use Eclipse layout & android-plugin & Scala libs installer)
 - [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8)         (A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna))
