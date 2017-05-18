@@ -19,6 +19,7 @@ Here are some templates maintained by the developers of the projects that are up
 - [akka/akka-java-seed.g8](https://github.com/akka/akka-java-seed.g8)                   (A minimal seed template for an Akka in Java
 )
 - [akka/hello-akka.g8](https://github.com/akka/hello-akka.g8)                           (Simple Akka application)
+- [akka/akka-http-scala-seed.g8](https://github.com/akka/akka-http-scala-seed.g8.git)                           (A Giter8 template for Akka HTTP in Scala)
 
 #### Play
 
