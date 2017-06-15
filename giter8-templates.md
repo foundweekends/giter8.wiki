@@ -159,7 +159,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [harshad-deo/sbtbase.g8](https://github.com/harshad-deo/sbtbase.g8)                   (sbt project with linting, code formatting and a few useful plugins)
 - [j5ik2o/sbt-with-scalafmt.g8](https://github.com/j5ik2o/sbt-with-scalafmt.g8)         (sbt with Scalafmt)
 - [kurochan/java-seed.g8](https://github.com/kurochan/java-seed.g8)                     (A simple hello world app in Java.)
-- [lewismj/sbt-library-template.g8](https://github.com/lewismj/sbt-library-template.g8) (A simple library project with assembly (Scala 2.12, no use of Build.scala))
+- [lewismj/sbt-project.g8](https://github.com/lewismj/sbt-project.g8) (Modern Scala 2.12 project template, incorporates tut, microsites and default layout, 'core', 'tests', 'doc' etc...)
 - [lewismj/sbt-template.g8](https://github.com/lewismj/sbt-template.g8)                 (Multi-module project with application (Scala 2.12, no use of Build.scala))
 - [lloydmeta/seed-scala.g8](https://github.com/lloydmeta/seed-scala.g8)                 (Scala skeleton project w/ Scalatest, Scalafmt, Wartremover, Coursier and scalac options configured)
 - [pmandera/basic-scala-project.g8](https://github.com/pmandera/basic-scala-project.g8) (Simple scala project. Fork of [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8) using specs2 instead of ScalaTest.)
