@@ -103,6 +103,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [mhamrah/sbt.g8](https://github.com/mhamrah/sbt.g8)                                   (A slimmer version of [ymasory's sbt](https://github.com/ymasory/sbt.g8) project with typesafe config, logback, scalatest and akka. Features a [spray](http://spray.io) option via `g8 mhamrah/sbt -b spray`.)
 - [cfeduke/akka-scala-sbt.g8](https://github.com/cfeduke/akka-scala-sbt.g8)             (**2014**. Akka 2.2, Scala)
 - [yannick-cw/elm-akka-http.g8](https://github.com/yannick-cw/elm-akka-http.g8) (Elm running on Akka-Http)
+- [liquidarmour/akka-http-docker.g8](https://github.com/liquidarmour/akka-http-docker.g8) (An Akka HTTP application ready to release and run in Docker)
 
 #### Fast data / Spark / Flink
 
