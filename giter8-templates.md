@@ -161,7 +161,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [kurochan/java-seed.g8](https://github.com/kurochan/java-seed.g8)                     (A simple hello world app in Java.)
 - [lewismj/sbt-project.g8](https://github.com/lewismj/sbt-project.g8) (Modern Scala 2.12 project template, incorporates tut, microsites and default layout, 'core', 'tests', 'doc' etc...)
 - [lewismj/sbt-template.g8](https://github.com/lewismj/sbt-template.g8)                 (Multi-module project with application (Scala 2.12, no use of Build.scala))
-- [lloydmeta/seed-scala.g8](https://github.com/lloydmeta/seed-scala.g8)                 (Scala skeleton project w/ Scalatest, Scalafmt, Wartremover, Coursier and scalac options configured)
+- [lloydmeta/seed-scala.g8](https://github.com/lloydmeta/seed-scala.g8)                 (Scala skeleton project w/ Scalatest, DocTest, Scalafmt, Wartremover, Coursier and scalac options configured)
 - [pmandera/basic-scala-project.g8](https://github.com/pmandera/basic-scala-project.g8) (Simple scala project. Fork of [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8) using specs2 instead of ScalaTest.)
 - [rlazoti/scala-sbt.g8](https://github.com/rlazoti/scala-sbt.g8)                       (An app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.)
 - [adinapoli/sbt-revolver.g8](https://github.com/adinapoli/scala-sbt-revolver.g8)       (**2012**. Generic sbt project with sbt-revolver)
