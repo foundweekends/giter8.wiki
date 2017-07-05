@@ -13,4 +13,4 @@ When you're working on giter8 locally you probably want to try out your changes 
 
 ## To get back to normal version:
 
-- From a shell session run `cs foundweekends/g8`
+- From a shell session run `cs foundweekends/giter8`
