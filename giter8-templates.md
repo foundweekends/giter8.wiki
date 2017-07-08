@@ -57,6 +57,10 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [scalatra/scalatra-sbt.g8](https://github.com/scalatra/scalatra-sbt.g8)               (Basic Scalatra template using SBT 0.13.x.)
 
+#### Spark
+
+- [holdenk/sparkProjectTemplate.g8](https://github.com/holdenk/sparkProjectTemplate.g8) (Template for Scala [Apache Spark](http://www.spark-project.org) project).
+
 #### Spark Job Server
 
 - [spark-jobserver/spark-jobserver.g8](https://github.com/spark-jobserver/spark-jobserver.g8) (Template for Spark Jobserver)
