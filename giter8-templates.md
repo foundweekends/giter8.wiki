@@ -77,6 +77,11 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [inkytonik/kiama.g8](https://github.com/inkytonik/kiama.g8)                           (Kiama-based Scala projects)
 
+#### sbt-typescript
+
+- [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Typescript Angular2 application)
+- [joost-de-vries/play-reactjs-typescript.g8](https://github.com/joost-de-vries/play-reactjs-typescript.g8) (Play Typescript ReactJs Typescript)
+
 ## Third-party and/or old templates
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated. We've put last updated year on some of them (e.g. **2012**).
@@ -88,8 +93,6 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 #### Play
 
-- [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Typescript Angular2 application)
-- [joost-de-vries/play-reactjs-typescript.g8](https://github.com/joost-de-vries/play-reactjs-typescript.g8) (Play Typescript ReactJs Typescript)
 - [ict-group/ict-play-template.g8](https://github.com/ict-group/ict-play-template.g8)   (A Play, Scalikejdbc, Swagger REST CRUD template)
 - [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
 - [guardian/scala-play.g8](https://github.com/guardian/scala-play.g8)                   (Play g8 template)
