@@ -88,7 +88,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 #### Play
 
-- [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Angular2 Typescript application)
+- [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Typescript Angular2 application)
+- [joost-de-vries/play-reactjs-typescript.g8](https://github.com/joost-de-vries/play-reactjs-typescript.g8) (Play Typescript ReactJs Typescript)
 - [ict-group/ict-play-template.g8](https://github.com/ict-group/ict-play-template.g8)   (A Play, Scalikejdbc, Swagger REST CRUD template)
 - [xuwei-k/play.g8](https://github.com/xuwei-k/play.g8)                                 (Play project template for Scala users)
 - [guardian/scala-play.g8](https://github.com/guardian/scala-play.g8)                   (Play g8 template)
