@@ -12,6 +12,11 @@ Here are some templates maintained by the developers of the projects that are up
 - [scala/scala-seed.g8](https://github.com/scala/scala-seed.g8)                         (Seed template for Scala)
 - [scala/hello-world.g8](https://github.com/scala/hello-world.g8)                       (A minimal Scala application)
 
+#### Dotty
+
+- [lampepfl/dotty.g8](https://github.com/lampepfl/dotty.g8)                             (simple dotty-compiled sbt project template)
+- [lampepfl/dotty-cross.g8](https://github.com/lampepfl/dotty-cross.g8)                 (Dotty and Scala 2 cross-compiled sbt template)
+
 #### Akka
 
 - [akka/akka-scala-seed.g8](https://github.com/akka/akka-scala-seed.g8)                 (A minimal seed template for an Akka with Scala build
