@@ -186,6 +186,10 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [ymasory/sbt-code-quality.g8](https://github.com/ymasory/sbt-code-quality.g8)         (**2013**. CheckStyle and PMD for Java projects)
 - [ymasory/sbt.g8](https://github.com/ymasory/sbt.g8)                                   (**2013**. Generic sbt project for projects using GitHub)
 
+#### Scala Native
+
+- [jokade/scalanative-cocoa-seed.g8](https://github.com/jokade/scalanative-cocoa-seed.g8)       (Template for [Cocoa projects with scala-native](https://github.com/jokade/scalanative-cocoa))
+
 #### Others
 
 - [adinapoli/scalaz-revolver.g8](https://github.com/adinapoli/scalaz-revolver.g8.git)   (Generic sbt project with scalaz 7 and sbt-revolver)
