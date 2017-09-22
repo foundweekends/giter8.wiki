@@ -60,7 +60,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 #### Scalatra
 
-- [scalatra/scalatra.g8](https://github.com/scalatra/scalatra.g8)               (Basic Scalatra template using SBT 0.13.x.)
+- [scalatra/scalatra.g8](https://github.com/scalatra/scalatra.g8)               (Basic Scalatra project template)
 
 #### Spark
 
