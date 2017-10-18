@@ -129,6 +129,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 #### Scala.js
 
 - [Daxten/bay-scalajs.g8](https://github.com/Daxten/bay-scalajs.g8)                     (A Scala.js template with scaffolding, postgres, scalajs-react and play-framework in the backen)
+- [vmunier/play-scalajs.g8](https://github.com/vmunier/play-scalajs.g8) (Template to get started with [Play](https://www.playframework.com/) and [Scala.js](https://www.scala-js.org/))
 
 #### Android / mobile
 
