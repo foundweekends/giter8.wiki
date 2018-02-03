@@ -131,6 +131,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [Daxten/bay-scalajs.g8](https://github.com/Daxten/bay-scalajs.g8)                     (A Scala.js template with scaffolding, postgres, scalajs-react and play-framework in the backen)
 - [vmunier/play-scalajs.g8](https://github.com/vmunier/play-scalajs.g8) (Template to get started with [Play](https://www.playframework.com/) and [Scala.js](https://www.scala-js.org/))
 - [vmunier/akka-http-scalajs.g8](https://github.com/vmunier/akka-http-scalajs.g8) (Template to get started with [Akka HTTP](https://doc.akka.io/docs/akka-http/current/scala/http/introduction.html) and [Scala.js](https://www.scala-js.org/))
+- [VEINHORN/chrome-extension.g8](https://github.com/VEINHORN/chrome-extension.g8) (Template to get started with [Chrome API](https://developer.chrome.com/extensions/getstarted) and [Scala.js](https://www.scala-js.org/))
 
 #### Android / mobile
 
