@@ -87,6 +87,10 @@ Here are some templates maintained by the developers of the projects that are up
 - [joost-de-vries/play-angular-typescript.g8](https://github.com/joost-de-vries/play-angular-typescript.g8) (Play Typescript Angular2 application)
 - [joost-de-vries/play-reactjs-typescript.g8](https://github.com/joost-de-vries/play-reactjs-typescript.g8) (Play Typescript ReactJs Typescript)
 
+#### Udash
+
+- [https://github.com/UdashFramework/udash.g8](https://github.com/UdashFramework/udash.g8) (Udash with configured Scala.js, Spring, Jetty and sbt-native-packager)
+
 ## Third-party and/or old templates
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated. We've put last updated year on some of them (e.g. **2012**).
