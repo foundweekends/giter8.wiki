@@ -137,6 +137,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [vmunier/akka-http-scalajs.g8](https://github.com/vmunier/akka-http-scalajs.g8) (Template to get started with [Akka HTTP](https://doc.akka.io/docs/akka-http/current/scala/http/introduction.html) and [Scala.js](https://www.scala-js.org/))
 - [VEINHORN/chrome-extension.g8](https://github.com/VEINHORN/chrome-extension.g8) (Template to get started with [Chrome API](https://developer.chrome.com/extensions/getstarted) and [Scala.js](https://www.scala-js.org/))
 - [dborisenko/scalajs-react-play-material-ui.g8](https://github.com/dborisenko/scalajs-react-play-material-ui.g8) (Client-server application template with Scala.js, React, Material-UI and Play)
+- [dborisenko/scalajs-react-play-elemental-ui.g8](https://github.com/dborisenko/scalajs-react-play-elemental-ui.g8) (Client-server application template with Scala.js, React, Elemental-UI and Play)
 
 #### Android / mobile
 
