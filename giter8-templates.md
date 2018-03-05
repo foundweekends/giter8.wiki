@@ -237,7 +237,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8)         (**2014**. A sample scala project for accessing native libraries with [JNA](https://github.com/twall/jna))
 - [tysonjh/scalaMacro.g8](https://github.com/tysonjh/scalaMacro.g8)                     (**2014**. A template for Scala Macros using the Macro Paradise plugin.)
 - [tysonjh/sprayTwirlTemplate.g8](https://github.com/tysonjh/sprayTwirlTemplate.g8)     (**2014**. A template for spray-can with twirl, templating, assembly, revolver (Scala))
-- [spotify/scio-template.g8](https://github.com/spotify/scio-template.g8)               (**2017**. A template for [Scio](https://github.com/spotify/scio))
+- [spotify/scio.g8](https://github.com/spotify/scio.g8)               (**2017**. A template for [Scio](https://github.com/spotify/scio))
 - [yarenty/h2o-spark-seed.g8](https://github.com/yarenty/h2o-spark-seed.g8)             (**2017**. Starting template for Sparkling-Water(H2O) Machine Learning framework on Spark (Scala))
 - [yarenty/tensorflow-scala-seed.g8](https://github.com/yarenty/tensorflow-scala-seed.g8)             (**2017**. Template for *production like project* of Tensorflow using scala.
 
