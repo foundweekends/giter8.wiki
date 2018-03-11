@@ -11,6 +11,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [scala/scala-seed.g8](https://github.com/scala/scala-seed.g8)                         (Seed template for Scala)
 - [scala/hello-world.g8](https://github.com/scala/hello-world.g8)                       (A minimal Scala application)
+- [scala/scalatest-example.g8](https://github.com/scala/scalatest-example.g8)           (A template for trying out ScalaTest)
 
 #### Dotty
 
