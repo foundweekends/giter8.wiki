@@ -20,11 +20,9 @@ Here are some templates maintained by the developers of the projects that are up
 
 #### Akka
 
-- [akka/akka-scala-seed.g8](https://github.com/akka/akka-scala-seed.g8)                 (A minimal seed template for an Akka with Scala build
-)
-- [akka/akka-java-seed.g8](https://github.com/akka/akka-java-seed.g8)                   (A minimal seed template for an Akka in Java
-)
-- [akka/akka-http-scala-seed.g8](https://github.com/akka/akka-http-scala-seed.g8.git)                           (A Giter8 template for Akka HTTP in Scala)
+- [akka/akka-quickstart-scala.g8](https://github.com/akka-quickstart-scala.g8)                   (Akka Quickstart with Scala build)
+- [akka/akka-quickstart-java.g8](https://github.com/akka/akka-quickstart-java.g8)                   (Akka Quickstart with Java)
+- [akka/akka-http-quickstart-scala.g8](https://github.com/akka/akka-http-quickstart-scala.g8)                           (Akka HTTP quickstart in Scala)
 
 #### Play
 
