@@ -26,7 +26,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 #### Akka
 
-- [akka/akka-quickstart-scala.g8](https://github.com/akka-quickstart-scala.g8)
+- [akka/akka-quickstart-scala.g8](https://github.com/akka/akka-quickstart-scala.g8)
 (Akka Quickstart with Scala)
 - [akka/akka-quickstart-java.g8](https://github.com/akka/akka-quickstart-java.g8)
 (Akka Quickstart with Java)
