@@ -175,6 +175,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (**2017** A docker ready akka HTTP template with slick, in-memory postgres for tests, swagger-doc, swagger-ui, hickaricp, Flyway Migration and AWS Cognito Auth)
 - [innFactory/bootstrap-akka-graphql.g8](https://github.com/innFactory/bootstrap-akka-graphql.g8)
 (**2017** Like the http microservice template but with sangria graphql support)
+- [niqdev/akka-seed.g8](https://github.com/niqdev/akka-seed.g8) (**2018** Akka HTTP template)
 
 #### Fast data / Spark / Flink
 
