@@ -146,6 +146,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (Compile-time DI Play template. Includes test harnesses.)
 - [lloydmeta/slim-play.g8](https://github.com/lloydmeta/slim-play.g8)
 (A slim Play app that is almost Sinatra-like.)
+- [muya/play-sbt-scala-seed.g8.g8](https://github.com/muya/play-sbt-scala-seed.g8)
+(Scala Play Framework template with SBT Layout)
 - [sameergarg/scala-play-macwire-reactivemongo.g8](https://github.com/sameergarg/scala-play-macwire-reactivemongo.g8)
 (**2014**. Play 2.3, Scala, macwire and reactive mongo)
 - [tysonjh/playJavaBootstrap.g8](https://github.com/tysonjh/playJavaBootstrap.g8)
