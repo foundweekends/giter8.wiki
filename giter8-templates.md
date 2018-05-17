@@ -31,7 +31,9 @@ Here are some templates maintained by the developers of the projects that are up
 - [akka/akka-quickstart-java.g8](https://github.com/akka/akka-quickstart-java.g8)
 (Akka Quickstart with Java)
 - [akka/akka-http-quickstart-scala.g8](https://github.com/akka/akka-http-quickstart-scala.g8)
-(Akka HTTP quickstart in Scala)
+(Akka HTTP Quickstart in Scala)
+- [akka/akka-http-quickstart-java.g8](https://github.com/akka/akka-http-quickstart-java.g8)
+(Akka HTTP Quickstart in Java)
 
 #### Play
 
