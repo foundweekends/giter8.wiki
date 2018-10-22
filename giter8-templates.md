@@ -125,6 +125,10 @@ Here are some templates maintained by the developers of the projects that are up
 - [https://github.com/UdashFramework/udash.g8](https://github.com/UdashFramework/udash.g8)
 (Udash with configured Scala.js, Spring, Jetty and sbt-native-packager)
 
+#### Gatling
+
+- [https://github.com/gatling/gatling.g8](https://github.com/gatling/gatling.g8) (Gatling performance test suite)
+
 ## Third-party and/or old templates
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated. We've put last updated year on some of them (e.g. **2012**).
