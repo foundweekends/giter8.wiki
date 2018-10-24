@@ -294,6 +294,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [rlazoti/scala-sbt.g8](https://github.com/rlazoti/scala-sbt.g8)
 (An app with ScalaTest, Scala 2.10.2, sbt 0.12.3, sbt-eclipse and sbt-package-dist plugins.)
 - [adinapoli/sbt-revolver.g8](https://github.com/adinapoli/scala-sbt-revolver.g8)
+- [kasured/scala-sbt.g8](https://github.com/kasured/scala-sbt.g8)(Giter8 template ships with Scala, SBT, Scalatest, Scala Logging and Cats Core. Package name and versions go with the sensible default values)
 (**2012**. Generic sbt project with sbt-revolver)
 - [akiomik/scala-migrations.g8](https://github.com/akiomik/scala-migrations.g8)
 (**2013**. A template for sbt projects using [scala-migrations](https://code.google.com/p/scala-migrations/).)
