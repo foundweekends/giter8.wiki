@@ -322,7 +322,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (A simple [http4s](https://github.com/http4s/http4s) template)
 - [edinhodzic/kyriakos-rest-micro-service-spray.g8](https://github.com/edinhodzic/kyriakos-rest-micro-service-spray.g8)
 (REST CRUD microservice based on Sbt, Spray, MongoDb, Kamon metrics)
-- [guardian/scala-aws-lambda.g8](https://github.com/guardian/scala-aws-lambda.g8)
+- [guardian/lambda-scala-boilerplate.g8](https://github.com/guardian/lambda-scala-boilerplate.g8)
 (Scala AWS lambda g8 template)
 - [jimschubert/finatra.g8](https://github.com/jimschubert/finatra.g8)
 (A simple Finatra 2.5 template with sbt-revolver and sbt-native-packager)
