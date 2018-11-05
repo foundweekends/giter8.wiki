@@ -306,6 +306,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (**2013**. CheckStyle and PMD for Java projects)
 - [ymasory/sbt.g8](https://github.com/ymasory/sbt.g8)
 (**2013**. Generic sbt project for projects using GitHub)
+- [elbaulp/elbaulp-scala.g8](https://github.com/elbaulp/elbaulp-scala.g8) (Simple Scala project with Property Checks, ScalaTest and log4j)
 
 #### Scala Native
 
