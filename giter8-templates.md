@@ -378,7 +378,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [semberal/slick-sbt-project.g8](https://github.com/semberal/slick-sbt-project.g8)
 (**2014**. A template for Slick database access library with BoneCP connection pool and Typesafe config)
 - [Jannyboy11/ScalaDemoPlugin.g8](https://github.com/Jannyboy11/ScalaDemoPlugin.g8)
-(**2018**. Bukkit plugins using Scala for Minecraft)
+(**2018**. A template for Bukkit plugins in Scala)
 - [softprops/chrome-plugin.g8](https://github.com/softprops/chrome-plugin.g8)
 (**2012**. Google Chrome Plugin g8 template)
 - [tboloo/scala-jna-project.g8](https://github.com/tboloo/scala-jna-project.g8)
