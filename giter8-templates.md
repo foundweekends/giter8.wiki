@@ -108,6 +108,9 @@ Here are some templates maintained by the developers of the projects that are up
 - [scalafx/scalafx.g8](https://github.com/scalafx/scalafx.g8)
 (Creates a ScalaFX project with build support of sbt and dependencies.)
 
+- [sfxcode](https://github.com/sfxcode/sapphire-sbt.g8)
+(Creates MVC ScalaFX App based on [sapphire-core](https://sfxcode.github.io/sapphire-core)
+
 #### Kiama
 
 - [inkytonik/kiama.g8](https://github.com/inkytonik/kiama.g8)
