@@ -211,6 +211,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (Client-server application template with Scala.js, React, Material-UI and Play)
 - [dborisenko/scalajs-react-play-elemental-ui.g8](https://github.com/dborisenko/scalajs-react-play-elemental-ui.g8)
 (Client-server application template with Scala.js, React, Elemental-UI and Play)
+- [shadaj/create-react-scala-app.g8](https://github.com/shadaj/create-react-scala-app.g8)
+(Write React apps in Scala just like you would in ES6)
 
 #### Android / mobile
 
