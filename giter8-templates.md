@@ -17,6 +17,8 @@ Here are some templates maintained by the developers of the projects that are up
 - [scala/scalatest-example.g8](https://github.com/scala/scalatest-example.g8)
 (A template for trying out ScalaTest)
 
+#### ZIO
+
 #### Dotty
 
 - [lampepfl/dotty.g8](https://github.com/lampepfl/dotty.g8)
