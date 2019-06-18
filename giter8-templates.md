@@ -18,6 +18,10 @@ Here are some templates maintained by the developers of the projects that are up
 (A template for trying out ScalaTest)
 
 #### ZIO
+- [Clover-Group/zio-template.g8](https://github.com/Clover-Group/zio-template.g8)
+(A minimal ZIO application)
+- [Clover-Group/zio-cats.g8](https://github.com/Clover-Group/zio-cats.g8)
+(A minimal ZIO application with Cats integration)
 
 #### Dotty
 
