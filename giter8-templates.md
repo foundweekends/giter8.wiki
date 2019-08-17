@@ -193,6 +193,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [innFactory/bootstrap-akka-graphql.g8](https://github.com/innFactory/bootstrap-akka-graphql.g8)
 (**2017** Like the http microservice template but with sangria graphql support)
 - [niqdev/akka-seed.g8](https://github.com/niqdev/akka-seed.g8) (**2018** Akka HTTP template)
+- [Bunyod/akka-http-tapir.g8](https://github.com/Bunyod/akka-http-tapir.g8) (2019 Akka HTTP Swagger REST template)
 
 #### Fast data / Spark / Flink
 
