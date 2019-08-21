@@ -283,6 +283,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (A multi-project build with packaging and dependencies)
 - [chrislewis/basic-project.g8](https://github.com/chrislewis/basic-project.g8)
 (Bootstrapped sbt project with simple configuration)
+- [DevInsideYou/cat.g8](https://github.com/DevInsideYou/cat.g8)
+(A template for Clean Architecture)
 - [djspiewak/base.g8](https://github.com/djspiewak/base.g8)
 (My cool template)
 - [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8)
