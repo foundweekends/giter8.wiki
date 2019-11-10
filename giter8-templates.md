@@ -17,6 +17,10 @@ Here are some templates maintained by the developers of the projects that are up
 - [scala/scalatest-example.g8](https://github.com/scala/scalatest-example.g8)
 (A template for trying out ScalaTest)
 
+#### Functional Programming (Various)
+
+- [justinhj/fp-starter-pack.g8](https://github.com/justinhj/fp-starter-pack.g8)
+
 #### ZIO
 - [Clover-Group/zio-template.g8](https://github.com/Clover-Group/zio-template.g8)
 (A minimal ZIO application)
