@@ -142,6 +142,9 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [https://github.com/gatling/gatling.g8](https://github.com/gatling/gatling.g8) (Gatling performance test suite)
 
+#### xsbt-web-plugin
+
+- [earldouglas/xsbt-web-plugin.g8](https://github.com/earldouglas/xsbt-web-plugin.g8) (Seed Template for [xsbt-web-plugin](https://github.com/earldouglas/xsbt-web-plugin))
 ## Third-party and/or old templates
 
 Giter8 has been around since 2010, so some templates are fairly new while others are outdated. We've put last updated year on some of them (e.g. **2012**).
