@@ -416,8 +416,9 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [yarenty/h2o-spark-seed.g8](https://github.com/yarenty/h2o-spark-seed.g8)
 (**2017**. Starting template for Sparkling-Water(H2O) Machine Learning framework on Spark (Scala))
 - [yarenty/tensorflow-scala-seed.g8](https://github.com/yarenty/tensorflow-scala-seed.g8)
-(**2017**. Template for *production like project* of Tensorflow using scala.
-
+(**2017**. Template for *production like project* of Tensorflow using scala.)
+- [Biacco42/scala-jfx-jre-pack.g8](https://github.com/Biacco42/scala-jfx-jre-pack.g8)
+(**2020**. A template for OpenJFX. This also includes a release command that builds a package composed of your application jar, minimized JRE, and launch script.)
 
 ### Searching GitHub
 
