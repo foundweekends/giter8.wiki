@@ -135,6 +135,9 @@ Here are some templates maintained by the developers of the projects that are up
 - [joost-de-vries/play-reactjs-typescript.g8](https://github.com/joost-de-vries/play-reactjs-typescript.g8)
 (Play Typescript ReactJs Typescript)
 
+#### React
+- [https://github.com/ddanielbee/typescript-react.g8](https://github.com/ddanielbee/typescript-react.g8)(React + Typescript application)
+
 #### Udash
 
 - [https://github.com/UdashFramework/udash.g8](https://github.com/UdashFramework/udash.g8)
