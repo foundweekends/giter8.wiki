@@ -20,6 +20,7 @@ Here are some templates maintained by the developers of the projects that are up
 #### Functional Programming (Various)
 
 - [justinhj/fp-starter-pack.g8](https://github.com/justinhj/fp-starter-pack.g8)
+(A template for Cats, Zio, Monix and Fs2 setup + ammonite REPL)
 
 #### ZIO
 - [Clover-Group/zio-template.g8](https://github.com/Clover-Group/zio-template.g8)
