@@ -71,7 +71,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 #### Scalafix
 
-- [olafurpg/scalafix.g8](https://github.com/olafurpg/scalafix.g8)
+- [scalacenter/scalafix.g8](https://github.com/scalacenter/scalafix.g8)
 (Template to start with scalafix rewrite development)
 
 #### http4s
