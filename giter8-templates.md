@@ -137,16 +137,16 @@ Here are some templates maintained by the developers of the projects that are up
 (Play Typescript ReactJs Typescript)
 
 #### React
-- [https://github.com/ddanielbee/typescript-react.g8](https://github.com/ddanielbee/typescript-react.g8)(React + Typescript application)
+- [ddanielbee/typescript-react.g8](https://github.com/ddanielbee/typescript-react.g8)(React + Typescript application)
 
 #### Udash
 
-- [https://github.com/UdashFramework/udash.g8](https://github.com/UdashFramework/udash.g8)
+- [UdashFramework/udash.g8](https://github.com/UdashFramework/udash.g8)
 (Udash with configured Scala.js, Spring, Jetty and sbt-native-packager)
 
 #### Gatling
 
-- [https://github.com/gatling/gatling.g8](https://github.com/gatling/gatling.g8) (Gatling performance test suite)
+- [gatling/gatling.g8](https://github.com/gatling/gatling.g8) (Gatling performance test suite)
 
 #### xsbt-web-plugin
 
@@ -182,7 +182,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (**2014**. Play 2.2, Java, with Twitter Bootstrap)
 - [mbseid/play-mongo-securesocial.g8](https://github.com/mbseid/play-mongo-securesocial.g8)
 (**2013**. Play 2.1 application. Comes rolled with Salat driver for MongoDB, and SecureSocial for authentication.)
-- [https://github.com/polentino/play-gradle-template.g8](https://github.com/polentino/play-gradle-template.g8) **2020** Play 2.6 template that will setup also Liquibase, H2/MySQL, Swagger-UI and, if enabled, also Typescript client API generation from swagger definition and inclusion in a simple Angular project to showcase its usage.
+- [polentino/play-gradle-template.g8](https://github.com/polentino/play-gradle-template.g8) **2020** Play 2.6 template that will setup also Liquibase, H2/MySQL, Swagger-UI and, if enabled, also Typescript client API generation from swagger definition and inclusion in a simple Angular project to showcase its usage.
 
 #### Akka
 
