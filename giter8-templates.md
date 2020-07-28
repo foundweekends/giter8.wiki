@@ -28,7 +28,9 @@ Here are some templates maintained by the developers of the projects that are up
 - [Clover-Group/zio-cats.g8](https://github.com/Clover-Group/zio-cats.g8)
 (A minimal ZIO application with Cats integration)
 - [ScalaConsultants/zio-akka-quickstart.g8](https://github.com/ScalaConsultants/zio-akka-quickstart.g8)
-(Basic Scala application build using ZIO, Akka HTTP and Slick)
+(A basic Scala application build using ZIO, Akka HTTP and Slick)
+- [ScalaConsultants/zio-dotty-quickstart.g8](https://github.com/ScalaConsultants/zio-dotty-quickstart.g8)
+(A basic Dotty application build using ZIO)
 
 #### Dotty
 
