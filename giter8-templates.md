@@ -429,6 +429,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (**2020**. A template for OpenJFX. This also includes a release command that builds a package composed of your application jar, minimized JRE, and launch script.)
 - [tonykoval/nifi-scala-bundle.g8](https://github.com/tonykoval/nifi-scala-bundle.g8)
 (**2020**. A template for generating a new Scala NiFi processor bundle)
+- [jeigrei/processing.g8](https://github.com/jeigrei/processing.g8)
+(**2020**. A template for quickly generating Processing sketches for use with Scala)
 
 ### Searching GitHub
 
