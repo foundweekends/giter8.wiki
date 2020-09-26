@@ -303,6 +303,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (Clean Architecture Template)
 - [DevInsideYou/scala-seed.g8](https://github.com/DevInsideYou/scala-seed.g8)
 (Scala seed)
+- [DevInsideYou/scala3-seed.g8](https://github.com/DevInsideYou/scala3-seed.g8)
+(Scala3 seed)
 - [djspiewak/base.g8](https://github.com/djspiewak/base.g8)
 (My cool template)
 - [fayimora/basic-scala-project.g8](https://github.com/fayimora/basic-scala-project.g8)
