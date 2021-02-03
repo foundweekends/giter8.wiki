@@ -289,6 +289,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 
 #### Base templates / ScalaTest / Specs2
 
+- [CiaraOBrien/scala3-macro-defaults.g8](https://github.com/CiaraOBrien/scala3-macro-defaults.g8)
+(A mildly opinionated Scala 3 defaults set, with an optional subproject for viewing compiler AST output without firehosing your terminal)
 - [aafa/bintray-sbt-template.g8](https://github.com/aafa/bintray-sbt-template.g8)
 (A Bintray sbt project)
 - [anvie/multiproject.g8](https://github.com/anvie/multiproject.g8)
