@@ -1,1 +1,0 @@
-This Section contains project templates, related to ZIO Ecosystem ![pic](https://github.com/zio/zio/blob/master/assets/zio-github/zio-github-01.png)
