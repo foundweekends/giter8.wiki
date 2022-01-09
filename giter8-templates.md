@@ -17,24 +17,9 @@ Here are some templates maintained by the developers of the projects that are up
 - [scala/scalatest-example.g8](https://github.com/scala/scalatest-example.g8)
 (A template for trying out ScalaTest)
 
-#### Functional Programming (Various)
-
-- [justinhj/fp-starter-pack.g8](https://github.com/justinhj/fp-starter-pack.g8)
-(A template for Cats, Zio, Monix and Fs2 setup + ammonite REPL)
-
 #### Cats
 
 - [typelevel/ce3.g8](https://github.com/typelevel/ce3.g8) (A template for a Cats Effect 3 application)
-
-#### ZIO
-- [Clover-Group/zio-template.g8](https://github.com/Clover-Group/zio-template.g8)
-(A minimal ZIO application)
-- [Clover-Group/zio-cats.g8](https://github.com/Clover-Group/zio-cats.g8)
-(A minimal ZIO application with Cats integration)
-- [ScalaConsultants/zio-akka-quickstart.g8](https://github.com/ScalaConsultants/zio-akka-quickstart.g8)
-(A basic Scala application build using ZIO, Akka HTTP and Slick)
-- [ScalaConsultants/zio-dotty-quickstart.g8](https://github.com/ScalaConsultants/zio-dotty-quickstart.g8)
-(A basic Dotty application build using ZIO)
 
 #### Dotty
 
@@ -247,6 +232,16 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 - [shadaj/create-react-scala-app.g8](https://github.com/shadaj/create-react-scala-app.g8)
 (Write React apps in Scala just like you would in ES6)
 
+#### ZIO
+- [Clover-Group/zio-template.g8](https://github.com/Clover-Group/zio-template.g8)
+(A minimal ZIO application)
+- [Clover-Group/zio-cats.g8](https://github.com/Clover-Group/zio-cats.g8)
+(A minimal ZIO application with Cats integration)
+- [ScalaConsultants/zio-akka-quickstart.g8](https://github.com/ScalaConsultants/zio-akka-quickstart.g8)
+(A basic Scala application build using ZIO, Akka HTTP and Slick)
+- [ScalaConsultants/zio-dotty-quickstart.g8](https://github.com/ScalaConsultants/zio-dotty-quickstart.g8)
+(A basic Dotty application build using ZIO)
+
 #### Android / mobile
 
 - [taisukeoe/android-pfn-app.g8](https://github.com/taisukeoe/android-pfn-app.g8)
@@ -445,6 +440,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (**2020**. A template for generating a new Scala NiFi processor bundle)
 - [jeigrei/processing.g8](https://github.com/jeigrei/processing.g8)
 (**2020**. A template for quickly generating Processing sketches for use with Scala)
+- [justinhj/fp-starter-pack.g8](https://github.com/justinhj/fp-starter-pack.g8)
+(A template for Cats, Zio, Monix and Fs2 setup + ammonite REPL)
 
 ### Searching GitHub
 
