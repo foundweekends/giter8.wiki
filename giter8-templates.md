@@ -39,6 +39,12 @@ Here are some templates maintained by the developers of the projects that are up
 - [akka/akka-http-quickstart-java.g8](https://github.com/akka/akka-http-quickstart-java.g8)
 (Akka HTTP Quickstart in Java)
 
+#### Pekko
+- [theiterators/pekko-http-quickstart-scala.g8](https://github.com/theiterators/pekko-http-quickstart-scala.g8)
+(Pekko Quickstart with Scala)
+- [theiterators/pekko-http-quickstart-java.g8](https://github.com/theiterators/pekko-http-quickstart-java.g8)
+(Pekko Quickstart with Java)
+
 #### Play
 
 - [playframework/play-scala-seed.g8](https://github.com/playframework/play-scala-seed.g8)
