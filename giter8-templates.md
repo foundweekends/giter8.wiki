@@ -76,6 +76,7 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [http4s/http4s.g8](https://github.com/http4s/http4s.g8)
 (http4s services)
+- [disneystreaming/smithy4s.g8](https://github.com/disneystreaming/smithy4s.g8) (smithy4s+http4s services)
 
 #### Unfiltered
 
