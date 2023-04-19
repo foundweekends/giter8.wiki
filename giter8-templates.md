@@ -76,7 +76,6 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [http4s/http4s.g8](https://github.com/http4s/http4s.g8)
 (http4s services)
-- [disneystreaming/smithy4s.g8](https://github.com/disneystreaming/smithy4s.g8) (smithy4s+http4s services)
 
 #### Unfiltered
 
@@ -450,6 +449,7 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (**2020**. A template for quickly generating Processing sketches for use with Scala)
 - [justinhj/fp-starter-pack.g8](https://github.com/justinhj/fp-starter-pack.g8)
 (A template for Cats, Zio, Monix and Fs2 setup + ammonite REPL)
+- [disneystreaming/smithy4s.g8](https://github.com/disneystreaming/smithy4s.g8) A template for http4s services backed by smithy4s
 
 ### Searching GitHub
 
