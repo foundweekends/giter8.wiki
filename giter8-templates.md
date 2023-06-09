@@ -154,6 +154,10 @@ Here are some templates maintained by the developers of the projects that are up
 
 - [bilal-fazlani/swiftbar4s.g8](https://github.com/bilal-fazlani/swiftbar4s.g8) (Template of creating a [SwiftBar](https://github.com/swiftbar/SwiftBar) plugin using [SwiftBar4s](https://github.com/bilal-fazlani/swiftbar4s))
 
+### Tapir
+
+- [softwaremill/tapir.g8](https://github.com/softwaremill/tapir.g8) (Template for creating simple [Tapir](https://github.com/softwaremill/tapir) application with a [Netty](https://github.com/netty/netty) backend and [upickle](https://github.com/com-lihaoyi/upickle) for JSON support)
+
 
 ## Third-party and/or old templates
 
