@@ -252,6 +252,8 @@ Giter8 has been around since 2010, so some templates are fairly new while others
 (A basic Scala application build using ZIO, Akka HTTP and Slick)
 - [ScalaConsultants/zio-dotty-quickstart.g8](https://github.com/ScalaConsultants/zio-dotty-quickstart.g8)
 (A basic Dotty application build using ZIO)
+- [lachezar/zio-scala-3-project.g8](https://github.com/lachezar/zio-scala-3-project.g8)
+(A seed project that creates Scala 3 + ZIO 2 web service application)
 
 #### Android / mobile
 
