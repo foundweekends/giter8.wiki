@@ -13,6 +13,8 @@ Here are some templates maintained by the developers of the projects that are up
 - [scala/scala-seed.g8](https://github.com/scala/scala-seed.g8)
 (Seed template for Scala)
 - [scala/scala3.g8](https://github.com/scala/scala3.g8) (A template for Scala 3 projects)
+- [scala/scala3-cross.g8](https://github.com/lampepfl/dotty-cross.g8)
+(Scala 3 and Scala 2 cross-compiled sbt template)
 - [scala/hello-world.g8](https://github.com/scala/hello-world.g8)
 (A minimal Scala application)
 - [scala/scalatest-example.g8](https://github.com/scala/scalatest-example.g8)
@@ -21,13 +23,6 @@ Here are some templates maintained by the developers of the projects that are up
 #### Cats
 
 - [typelevel/ce3.g8](https://github.com/typelevel/ce3.g8) (A template for a Cats Effect 3 application)
-
-#### Dotty
-
-- [lampepfl/dotty.g8](https://github.com/lampepfl/dotty.g8)
-(simple dotty-compiled sbt project template)
-- [lampepfl/dotty-cross.g8](https://github.com/lampepfl/dotty-cross.g8)
-(Dotty and Scala 2 cross-compiled sbt template)
 
 #### Akka
 
