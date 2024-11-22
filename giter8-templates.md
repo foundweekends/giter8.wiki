@@ -102,6 +102,9 @@ Here are some templates maintained by the developers of the projects that are up
 - [osekoo/spark-scala-template.g8](https://github.com/osekoo/spark-scala-template.g8)
 (Create a Scala project with [Apache Spark](http://www.spark-project.org) cluster (master + workers) and run application using docker ).
 
+- [CodelyTV/scala-spark-skeleton.g8](https://github.com/CodelyTV/scala-spark-skeleton.g8)
+(Template for creating a Scala project with [Apache Spark](http://www.spark-project.org), following idiomatic best practices and minimal dependencies).
+
 #### Spark Job Server
 
 - [spark-jobserver/spark-jobserver.g8](https://github.com/spark-jobserver/spark-jobserver.g8)
